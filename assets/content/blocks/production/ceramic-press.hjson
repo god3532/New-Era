@@ -1,0 +1,31 @@
+type: GenericCrafter
+size: 3
+health: 420
+category: crafting
+craftTime: 160.0
+consumes: {
+  power: 6.5
+  items: [
+    alumina/3
+    silicon/2
+    cast-iron/1
+  ]
+}
+outputItem: aluminoceramics/1
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: -top
+      color: "#ffaa44" 
+      glowIntensity: 0.8
+    }
+  ]
+}
+craftEffect: pulverize
+requirements: [ "steel/105", "chromium/70" ]
+research: kiln

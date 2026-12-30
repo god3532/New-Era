@@ -1,0 +1,9 @@
+type: Battery
+size: 6
+health: 1340
+category: power
+requirements: [ vanadium/120, high_quartz/95, lithium/210, titanium/90, silicon/80, lead/100 ]
+consumes: {
+  powerBuffered: 220000
+}
+research: vanadium-titanium-battery

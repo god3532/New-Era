@@ -1,0 +1,57 @@
+type: GenericCrafter
+size: 2
+health: 320
+craftTime: 60.0
+hasPower: true
+hasItems: true
+requirements: [
+  copper/60
+  lead/50
+  silicon/30
+]
+consumes: {
+  power: 1.5
+  items: [
+    copper/2
+    graphite/1
+    lead/1
+  ]
+}
+outputItem: copper-graphite-alloy/1
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 45.0
+  length: 13.0
+  sizeFrom: 5.5
+  sizeTo: 0.5
+  spin: 2.0
+  colorFrom: "d9825b"
+  colorTo: "8c4a2700"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 55.0
+  length: 8.0
+  sizeFrom: 2.0
+  sizeTo: 4.0
+  colorFrom: "d9c5b838"
+  colorTo: "eeeeee00"
+  cone: 5.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+  ]
+}
+category: crafting
+research: blast-furnace

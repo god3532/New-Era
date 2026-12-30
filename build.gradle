@@ -40,7 +40,7 @@ ext{
     // - latest: depend on the latest release of mindustry
     // - be: depend on the very latest commit of mindustry
     // - v<number>: depend on a specific commit
-    mindustryVersion = "v159.5"
+    mindustryVersion = "v159.6"
     isWindows = System.getProperty("os.name").toLowerCase().contains("windows")
     sdkRoot = System.getenv("ANDROID_HOME") ?: System.getenv("ANDROID_SDK_ROOT")
 }
@@ -100,4 +100,16 @@ tasks.register('deploy', Jar){
             delete "build/libs/${projectName}Android.jar"
         }
     }
+}
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+tasks.register('copyMod', Copy) {
+    dependsOn tasks.named('jar')
+    from(tasks.named('jar').flatMap { it.archiveFile })
+    into('C:/Users/Ezovt/AppData/Roaming/Mindustry/mods')
+}
+
+tasks.named('jar') {
+    finalizedBy('copyMod')
 }

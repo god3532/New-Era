@@ -1,0 +1,6 @@
+type: Router
+size: 2
+health: 480
+requirements: [ "brass/12", "zinc/8" ]
+category: distribution
+research: brass-router

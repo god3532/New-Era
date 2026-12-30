@@ -1,0 +1,11 @@
+type: LiquidBridge
+size: 1
+health: 440
+liquidCapacity: 24.0
+range: 12
+requirements: [ "cast-iron/12", "metaglass/8", "silicon/10" ]
+consumes: {
+  power: 0.5
+}
+category: liquid
+research: cast-iron-liquid-bridge

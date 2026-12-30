@@ -1,0 +1,60 @@
+type: "legs"
+health: 3000
+armor: 15
+speed: 0.62
+hitSize: 22
+isEnemy: true
+playerControllable: true
+rotateSpeed: 2.0
+outlineColor: "242424"
+outlineRadius: 4               
+legCount: 6
+legLength: 30
+legMoveSpace: 1
+legBaseOffset: 10
+stepShake: 1
+legLengthScl: 0.96
+legExtension: -15
+legPairOffset: 3
+legSpeed: 0.2
+rippleScale: 2
+weapons: [
+  {
+    name: "rusty-cannon"
+    top: true
+    x: 0
+    y: -4
+	mirror: false
+    reload: 80
+    shootSound: "shootArtillery"
+    bullet: {
+      type: ArtilleryBulletType
+      speed: 3
+      damage: 90
+      lifetime: 60
+      width: 12
+      height: 14
+      splashDamage: 50
+      splashDamageRadius: 40
+      frontColor: "ffaa44"
+      backColor: "884422"
+    }
+  }
+  {
+    name: "rusty-laser"
+    top: true
+    x: -6
+    y: -2
+    mirror: true
+    reload: 25
+    shootSound: "shootLaser"
+    bullet: {
+      type: LaserBoltBulletType
+      speed: 6
+      damage: 30
+      lifetime: 30
+      frontColor: "ff6644"
+      backColor: "aa2211"
+    }
+  }
+]

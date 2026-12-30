@@ -1,0 +1,7 @@
+type: Junction
+size: 1
+health: 220
+speed: 30.0
+requirements: [ "brass/2", "zinc/2" ]
+category: distribution
+research: brass-router

@@ -1,0 +1,50 @@
+type: ItemTurret
+size: 2
+health: 350
+range: 200
+reload: 30
+shootCone: 15
+rotateSpeed: 5
+targetAir: true
+targetGround: true
+shootSound: shootRipple
+outlineColor: "242424"
+outlineRadius: 3
+ammoTypes: {
+  vanadium: {
+    type: BasicBulletType
+    speed: 6
+    damage: 10
+    lifetime: 40
+    width: 8
+    height: 10
+    status: slow
+    statusDuration: 180
+    frontColor: "7a8b7a"
+    backColor: "4a6a4a"
+    hitEffect: hitLiquid
+    despawnEffect: hitLiquid
+  }
+}
+requirements: [
+  vanadium/50
+  steel/35
+  silicon/15
+]
+category: turret
+research: wave
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "ff8800ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}

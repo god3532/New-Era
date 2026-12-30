@@ -1,0 +1,11 @@
+type: Wall
+size: 2
+health: 6000
+armor: 20
+requirements: [
+  invar/16
+  titanium/8
+  silicon/4
+]
+category: defense
+research: scrap-wall

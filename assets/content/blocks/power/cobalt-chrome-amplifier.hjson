@@ -1,0 +1,8 @@
+type: PowerNode
+size: 1
+health: 150
+laserRange: 12
+maxNodes: 14
+requirements: [ "cobalt-chrome/6", "titanium/3", "silicon/4" ]
+category: power
+research: surge-tower

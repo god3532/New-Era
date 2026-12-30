@@ -1,0 +1,19 @@
+type: CoreBlock
+size: 6
+health: 6500
+armor: 8
+itemCapacity: 20000
+unitCapModifier: 26
+unitType: spark
+isFirstTier: false
+allowSpawn: true
+requiresCoreZone: false
+requirements: [
+  "steel/500"
+  "brass/350"
+  "high_quartz/250"
+  "silicon/300"
+  "lead/200"
+]
+category: effect
+research: core-shard

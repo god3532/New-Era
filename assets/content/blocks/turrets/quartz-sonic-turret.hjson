@@ -1,0 +1,97 @@
+type: ItemTurret
+size: 2
+health: 800
+category: turret
+targetAir: true
+targetGround: true
+range: 140.0
+reload: 40
+recoil: 2
+shake: 1
+shootCone: 5
+rotateSpeed: 5
+shootY: 4
+outlineColor: "242424"
+outlineRadius: 2
+shootSound: shoot
+hasPower: true
+consumes: {
+  power: 2.5
+}
+shootEffect: {
+  type: ParticleEffect
+  particles: 12
+  lifetime: 25
+  length: 40
+  line: true
+  strokeFrom: 2
+  strokeTo: 0.5
+  colorFrom: "ffffff44"
+  colorTo: "ffffff00"
+  cone: 360
+  interp: pow2Out
+}
+smokeEffect: {
+  type: ParticleEffect
+  particles: 6
+  lifetime: 20
+  length: 20
+  line: true
+  strokeFrom: 1.5
+  strokeTo: 0.3
+  colorFrom: "88ccff33"
+  colorTo: "88ccff00"
+  cone: 360
+  interp: pow2Out
+}
+ammoTypes: {
+  high_quartz: {
+    type: BasicBulletType
+    speed: 4.0
+    damage: 25
+    lifetime: 30
+    width: 0
+    height: 0
+    status: slow
+    statusDuration: 180
+    ammoMultiplier: 3
+    trailEffect: {
+      type: ParticleEffect
+      particles: 16
+      lifetime: 20
+      length: 60           
+      line: true
+      strokeFrom: 3
+      strokeTo: 0.5
+      colorFrom: "88ccff66"
+      colorTo: "88ccff00"
+      cone: 360
+      interp: pow2Out
+    }
+    trailChance: 0.5       
+    trailInterval: 3      
+    hitEffect: {
+      type: ParticleEffect
+      particles: 20
+      lifetime: 30
+      length: 80
+      line: true
+      strokeFrom: 4
+      strokeTo: 0.5
+      colorFrom: "88ccff88"
+      colorTo: "88ccff00"
+      cone: 360
+    }
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: []
+}
+requirements: [
+  high_quartz/40
+  silicon/30
+  titanium/15
+]
+research: low-quartz-sniper

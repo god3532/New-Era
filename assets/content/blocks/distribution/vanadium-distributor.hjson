@@ -1,0 +1,6 @@
+type: Router
+size: 2
+health: 200
+requirements: [ "vanadium/8", "steel/4", "silicon/4" ]
+category: distribution
+research: vanadium-router

@@ -1,0 +1,7 @@
+type: liquid
+color: 2d3135
+flammability: 0.0
+explosiveness: 0.0
+viscosity: 0.8
+heatCapacity: 1.0
+research: water

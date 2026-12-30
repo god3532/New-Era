@@ -1,0 +1,58 @@
+type: GenericCrafter
+size: 2
+health: 430
+category: crafting
+craftTime: 75.0
+hasLiquids: true
+consumes: {
+  power: 2.0
+  items: [
+    { item: "sulfur", amount: 4 }
+  ]
+  liquids: [
+    { liquid: "water", amount: 0.2 }
+  ]
+}
+outputLiquid: sulfuric-acid/0.2
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 3
+  lifetime: 50.0
+  length: 10.0
+  sizeFrom: 2.2
+  sizeTo: 4.5
+  colorFrom: "b8c93866"
+  colorTo: "8a991c00"
+  cone: 15.0
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 55.0
+  length: 8.0
+  sizeFrom: 1.8
+  sizeTo: 3.8
+  colorFrom: "b8c93848"
+  colorTo: "8a991c00"
+  cone: 8.0
+}
+updateEffectChance: 0.03
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: "-bottom"
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: sulfuric-acid
+      suffix: "-liquid"
+    }
+    DrawDefault
+  ]
+}
+requirements: [ "steel/70", "lead/80", "silicon/40" ]
+research: graphite-press

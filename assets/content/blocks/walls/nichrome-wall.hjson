@@ -1,0 +1,21 @@
+type: Wall
+size: 1
+health: 800
+requirements: [
+  nichrome/4
+  silicon/2
+]
+category: defense
+research: copper-wall-large
+destroyBullet: {
+  type: BasicBulletType
+  damage: 0
+  speed: 0.1
+  lifetime: 1.0
+  hitEffect: fireHit
+  despawnEffect: fireHit
+  splashDamage: 60
+  splashDamageRadius: 20
+  status: burning
+  statusDuration: 180
+}

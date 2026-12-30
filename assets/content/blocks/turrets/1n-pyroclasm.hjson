@@ -1,0 +1,117 @@
+type: ItemTurret
+size: 5
+health: 5000
+range: 320.0
+shootCone: 10.0
+rotateSpeed: 4.0
+shootSound: shootFlamePlasma
+reload: 3.5
+outlineColor: "242424"
+outlineRadius: 4
+targetAir: false
+targetGround: true
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.10
+}
+coolantMultiplier: 20.0
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+ammoTypes: {
+  coal: {
+    type: BasicBulletType
+    speed: 7.0
+    damage: 65
+    lifetime: 50.0
+    ammoMultiplier: 8
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.8
+    frontColor: ff9100
+	backColor: ff9100
+    lightColor: ff5500
+    status: burning
+    statusDuration: 250.0
+    pierce: true
+  }
+  coke: {
+    type: BasicBulletType
+    speed: 6.0
+    damage: 95
+    lifetime: 38.0
+    ammoMultiplier: 5
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.8
+    frontColor: ff5500
+	backColor: ff5500
+    lightColor: ff1100
+    status: burning
+    statusDuration: 420.0
+    pierce: true
+    hitSize: 22.0
+    rangeChange: -92
+  }
+  anthracite: {
+    type: BasicBulletType
+    speed: 5.0
+    damage: 185
+    lifetime: 40.0
+    ammoMultiplier: 3
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 1.0
+    frontColor: ffffff
+	backColor: ffffff
+    lightColor: ffaa00
+    status: burning
+    statusDuration: 800.0
+    pierce: true
+    hitSize: 34.0
+    splashDamage: 120
+    splashDamageRadius: 44.0
+    rangeChange: -120
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "ff8800ff"
+      progress: heat
+      drawRegion: true      
+    }
+    {
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "C17A3700"        
+      colorTo: "C17A37FF"      
+      progress: heat          
+      drawRegion: true      
+    }
+  ]
+}
+requirements: [
+  steel/700
+  copper/500
+  titanium/430
+  monel/320
+  silicon/340
+]
+category: turret
+research: 1m-inferno-cannon

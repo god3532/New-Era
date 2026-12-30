@@ -1,0 +1,10 @@
+type: Drill
+size: 1
+health: 90
+tier: 2
+drillTime: 500
+hasPower: false
+drawMineItem: false
+requirements: [ "tin/20", "copper/10" ]
+category: production
+research: coperdrill1

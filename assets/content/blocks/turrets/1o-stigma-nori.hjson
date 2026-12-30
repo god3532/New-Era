@@ -1,0 +1,77 @@
+type: ItemTurret
+size: 1
+health: 400
+category: turret
+targetAir: false
+targetGround: true
+range: 140.0
+reload: 15.0
+recoil: 1.0
+shootCone: 10.0
+rotateSpeed: 6.0
+outlineColor: "242424"
+outlineRadius: 2
+shootSound: shootFlamePlasma
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+ammoTypes: {
+  napalm-shell: {
+    type: BasicBulletType
+    speed: 5.5
+    damage: 25
+    lifetime: 24.0
+    width: 8
+    height: 10
+    hitEffect: hitFlameSmall
+    despawnEffect: hitFlameSmall
+    incendChance: 1.0
+    incendAmount: 2
+    status: burning
+    statusDuration: 240.0
+  }
+    thermite-grease: {
+    type: BasicBulletType
+    speed: 4.8
+    damage: 40
+    lifetime: 26.0
+    width: 9
+    height: 11
+    frontColor: "ffffff"
+    backColor: "ffaa00"
+    trailColor: "ff7700"
+    trailWidth: 2
+    trailLength: 6
+    splashDamage: 30
+    splashDamageRadius: 24.0
+    hitEffect: blastExplosion
+    despawnEffect: hitFlameSmall
+    incendChance: 1.0
+    incendAmount: 3
+    status: melting
+    statusDuration: 240.0
+    rangeChange: -15.0
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "eran-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ff6600ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  steel/40
+  cast-iron/30
+  silicon/25
+]
+research: duo

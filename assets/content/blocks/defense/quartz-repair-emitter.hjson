@@ -1,0 +1,22 @@
+type: MendProjector
+size: 1
+health: 150
+range: 40
+reload: 200
+healPercent: 6
+phaseBoost: 4
+phaseRangeBoost: 20
+hasPower: true
+consumes: {
+  power: 0.5
+  items: {
+    items: [
+      phase-fabric/1
+    ]
+    boost: true
+    optional: true
+  }
+}
+requirements: [ "high_quartz/25", "silicon/15", "lead/10" ]
+category: effect
+research: mender

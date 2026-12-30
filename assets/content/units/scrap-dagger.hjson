@@ -1,0 +1,34 @@
+type: "mech"
+health: 180
+armor: 1
+speed: 0.7
+hitSize: 8
+isEnemy: true
+playerControllable: true
+rotateSpeed: 4
+outlineColor: "242424"
+outlineRadius: 3
+immunities: [
+    "corroded"
+]
+weapons: [
+  {
+    name: "rusty-laser"
+    top: true
+    x: -5
+    y: 1
+	mirror: false
+    reload: 6
+    shootSound: "shoot"
+    bullet: {
+      type: BasicBulletType
+      speed: 4
+      damage: 8
+      lifetime: 25
+      width: 6
+      height: 8
+      frontColor: "ffaa66"
+      backColor: "aa5522"
+    }
+  }
+]

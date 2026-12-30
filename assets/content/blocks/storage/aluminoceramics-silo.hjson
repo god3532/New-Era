@@ -1,0 +1,11 @@
+type: StorageBlock
+size: 3
+health: 1200
+itemCapacity: 4000
+requirements: [
+  aluminoceramics/85
+  titanium/60
+  silicon/30
+]
+category: effect
+research: core-foundation

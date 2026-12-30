@@ -1,0 +1,10 @@
+type: Wall
+size: 1
+health: 770
+requirements: [
+  titanium/5
+  zinc/4
+]
+insulated: true
+category: defense
+research: titanium-wall

@@ -1,0 +1,93 @@
+type: ItemTurret
+size: 3
+health: 1650
+category: turret
+targetAir: true
+targetGround: false
+range: 260.0
+reload: 20.0
+recoil: 3.0
+shake: 1.0
+rotateSpeed: 7.0
+outlineColor: "242424"
+outlineRadius: 3
+shootSound: shootScatter
+shoot: {
+  type: ShootBarrel
+  shots: 2
+  barrels: [
+    -2.8,  -4.4, 0,   
+     2.8,  -4.4, 0    
+  ]
+}
+ammoTypes: {
+  choking-gas-shell: {
+    type: FlakBulletType
+    speed: 7.0
+    damage: 15
+    lifetime: 37.0
+    width: 5
+    height: 7
+    ammoMultiplier: 3
+    explodeRange: 30.0
+    splashDamage: 20
+    splashDamageRadius: 50
+    hitEffect: {
+      type: ParticleEffect
+      particles: 5
+      lifetime: 40.0
+      length: 10.0
+      sizeFrom: 3.0
+      sizeTo: 0.5
+      colorFrom: "c2c29d33"
+      colorTo: "9e9e7a00"
+    }
+    status: slow
+    statusDuration: 120.0
+  }
+  cobalt-zinc-bullet: {
+    type: FlakBulletType
+    speed: 8.5
+    damage: 35
+    lifetime: 30.0
+    width: 5
+    height: 7
+    ammoMultiplier: 2
+    explodeRange: 25.0
+    splashDamage: 45
+    splashDamageRadius: 32
+    frontColor: "ffffff"
+    backColor: "b0c4de"
+    hitEffect: flakExplosion
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ffffccff"
+      progress: heat
+      drawRegion: true
+    }
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "386B9A00"
+      colorTo: "386B9AFF"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  steel/110
+  zinc/90
+  silicon/100
+]
+research: scatter

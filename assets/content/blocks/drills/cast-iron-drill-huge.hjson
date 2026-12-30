@@ -1,0 +1,38 @@
+type: Drill
+size: 4
+health: 1800
+drillTime: 200.0   
+tier: 4
+requirements: [ "cast-iron/180", "silicon/95" ]
+consumes: {
+  power: 4.3
+  liquids: [
+    {liquid: "graphite-lubricant", amount: 0.1}
+  ]
+}
+liquidBoostIntensity: 1.9
+drawRim: true
+heatColor: ff3300
+destroyBullet: {
+  type: BasicBulletType
+  damage: 0
+  speed: 0.1
+  lifetime: 1.0
+  hitEffect: blastExplosion
+  despawnEffect: blastExplosion
+  splashDamage: 400
+  splashDamageRadius: 70.0
+  fragBullets: 32
+  fragBullet: {
+    type: BasicBulletType
+    speed: 7.0
+    damage: 65
+    lifetime: 25.0
+    width: 8
+    height: 20
+    frontColor: 7a7a7a
+    backColor: 3a3a3a
+  }
+}
+category: production
+research: cast-iron-drill

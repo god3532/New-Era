@@ -1,0 +1,7 @@
+type: LiquidJunction
+size: 1
+health: 390
+liquidCapacity: 20.0
+requirements: [ "cast-iron/4", "metaglass/2" ]
+category: liquid
+research: cast-iron-liquid-router

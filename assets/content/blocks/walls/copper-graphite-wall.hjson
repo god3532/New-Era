@@ -1,0 +1,11 @@
+type: Wall
+size: 1
+health: 600
+insulated: true
+absorbLasers: true
+requirements: [
+  copper-graphite-alloy/4
+  lead/2
+]
+category: defense
+research: copper-wall-large

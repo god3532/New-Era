@@ -1,0 +1,7 @@
+type: SolarGenerator
+size: 6
+health: 700
+powerProduction: 4.5
+requirements: [ "vanadium/80", "high_quartz/50", "silicon/65", "titanium/55" ]
+category: power
+research: quartz-panel

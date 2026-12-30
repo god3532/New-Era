@@ -1,0 +1,59 @@
+type: GenericCrafter
+size: 2
+health: 280
+category: crafting
+craftTime: 130.0
+consumes: {
+  power: 4.5
+  items: [
+    { item: "chromium", amount: 1 }
+    { item: "nickel", amount: 1 }
+  ]
+}
+outputItem: { item: "nichrome", amount: 1 }
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 45.0
+  length: 13.0
+  sizeFrom: 5.5
+  sizeTo: 0.5
+  spin: 2.0
+  colorFrom: "ff6633"
+  colorTo: "aa110000"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 55.0
+  length: 8.0
+  sizeFrom: 2.0
+  sizeTo: 4.0
+  colorFrom: "d9c5b838"
+  colorTo: "eeeeee00"
+  cone: 5.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    { type: "DrawDefault" }
+    {
+      type: "DrawGlowRegion"
+      suffix: "-tor"
+      color: "ff4411"
+      glowIntensity: 1.15
+      glowScale: 5.0
+    }
+  ]
+}
+requirements: [
+  { item: "chromium", amount: 50 }
+  { item: "cast-iron", amount: 60 }
+  { item: "silicon", amount: 40 }
+]
+research: chrome-synthesizer

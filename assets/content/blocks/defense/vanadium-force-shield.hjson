@@ -1,0 +1,23 @@
+type: ForceProjector
+size: 3
+health: 600
+radius: 120
+shieldHealth: 2500
+cooldownNormal: 1.5
+cooldownLiquid: 1.2
+cooldownBrokenBase: 0.35
+phaseRadiusBoost: 20
+hasPower: true
+consumes: {
+  power: 4.0
+  items: {
+    items: [
+      phase-fabric/1
+    ]
+    boost: true
+    optional: true
+  }
+}
+requirements: [ "vanadium/60", "titanium/40", "silicon/35" ]
+category: effect
+research: force-projector

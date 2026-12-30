@@ -1,0 +1,8 @@
+type: PowerNode
+size: 2
+health: 300
+laserRange: 12
+maxNodes: 18
+requirements: [ "chromium/10", "copper/15", "lead/8" ]
+category: power
+research: chromium-node

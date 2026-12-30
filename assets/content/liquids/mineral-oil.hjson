@@ -1,0 +1,9 @@
+type: Liquid
+color: "3b2f27"
+barColor: "261e19"
+viscosity: 0.85
+flammability: 1.2
+explosiveness: 0.2
+heatCapacity: 0.5
+effect: tarred
+research: water

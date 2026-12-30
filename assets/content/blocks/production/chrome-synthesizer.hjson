@@ -1,0 +1,71 @@
+type: GenericCrafter
+size: 3
+health: 500
+craftTime: 60.0
+hasPower: true
+hasItems: true
+hasLiquids: true
+requirements: [
+  { item: copper, amount: 90 }
+  { item: lead, amount: 50 }
+  { item: silicon, amount: 30 }
+  { item: chromium, amount: 1 }
+]
+consumes: {
+  power: 2.2
+  items: [
+    { item: lead, amount: 3 }
+    { item: silicon, amount: 1 }
+  ]
+  liquids: [
+    { liquid: water, amount: 0.15 }
+  ]
+}
+outputItem: {
+  item: chromium
+  amount: 1
+}
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 50.0
+  length: 20.0
+  sizeFrom: 7.0
+  sizeTo: 0.6
+  spin: 2.0
+  colorFrom: "e3f2fd"
+  colorTo: "64b5f600"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 65.0
+  length: 12.0
+  sizeFrom: 2.5
+  sizeTo: 5.0
+  colorFrom: "d9e8fb38"
+  colorTo: "ffffff00"
+  cone: 6.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-top"
+      color: "e3f2fd"
+      glowIntensity: 1.15
+      glowScale: 5.0
+    }
+  ]
+}
+category: crafting
+research: silicon-smelter

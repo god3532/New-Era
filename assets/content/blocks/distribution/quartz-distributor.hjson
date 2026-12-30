@@ -1,0 +1,6 @@
+type: Router
+size: 2
+health: 80
+requirements: [ "high_quartz/6", "silicon/3", "lead/3" ]
+category: distribution
+research: quartz-conveyor

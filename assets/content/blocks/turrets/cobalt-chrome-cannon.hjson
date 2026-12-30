@@ -1,0 +1,157 @@
+type: ItemTurret
+size: 4
+health: 3800
+category: turret
+targetAir: false
+targetGround: true
+range: 420.0
+reload: 130.0
+recoil: 6.0
+shake: 5.0
+shootCone: 5.0
+rotateSpeed: 1.5
+shootY: 12.0
+outlineColor: "242424"
+outlineRadius: 4
+shootSound: shootReign
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+shootEffect: shootBigSmoke2
+smokeEffect: blockExplosionSmoke
+ammoTypes: {
+  cobalt: {
+    type: ArtilleryBulletType
+    speed: 7.5          
+    damage: 140         
+    lifetime: 56.0
+    width: 14
+    height: 18
+    ammoMultiplier: 2
+    splashDamage: 90
+    splashDamageRadius: 48
+    knockback: 4.0
+    fragBullets: 6
+    fragVelocityMin: 0.6
+    fragVelocityMax: 1.4
+    fragBullet: {
+      type: BasicBulletType
+      speed: 5.0
+      damage: 25
+      lifetime: 10.0
+      width: 5
+      height: 7
+      frontColor: "ffffff"
+      backColor: "6a8da8"
+    }
+    frontColor: "ffffff"
+    backColor: "4e7596"
+    mixColorFrom: "365670"
+    hitEffect: blastExplosion
+    despawnEffect: blastExplosion
+  }
+  cobalt-zinc-bullet: {
+    type: ArtilleryBulletType
+    speed: 12.5         
+    damage: 320         
+    lifetime: 40.0
+    width: 12
+    height: 20
+    ammoMultiplier: 4  
+    pierce: true
+    pierceBuilding: true
+    pierceCap: 3
+    splashDamage: 130
+    splashDamageRadius: 30
+    knockback: 3.5
+    frontColor: "ffffff"
+    backColor: "b0c4de"  
+    mixColorFrom: "4e7596" 
+    trailColor: "b0c4de"
+    trailWidth: 3
+    trailLength: 12
+    hitEffect: hitBulletBig
+    despawnEffect: hitBulletBig
+  }
+  cobalt-chrome: {
+    type: ArtilleryBulletType
+    speed: 6.0
+    damage: 280
+    lifetime: 70.0
+    width: 16
+    height: 22
+    ammoMultiplier: 1
+    pierce: true
+    pierceBuilding: true
+    pierceCap: 5
+    splashDamage: 180
+    splashDamageRadius: 40
+    knockback: 6.0
+    frontColor: "ffffff"
+    backColor: "4e6375"
+    mixColorFrom: "324250"
+    hitEffect: {
+      type: MultiEffect
+      effects: [
+        blastExplosion
+        {
+          type: ParticleEffect
+          particles: 12
+          lifetime: 35.0
+          length: 32.0
+          sizeFrom: 3.0
+          sizeTo: 0.5
+          colorFrom: "93a1aa"
+          colorTo: "4a575e00"
+          cone: 360
+        }
+      ]
+    }
+    despawnEffect: {
+      type: MultiEffect
+      effects: [
+        blastExplosion
+        {
+          type: ParticleEffect
+          particles: 12
+          lifetime: 35.0
+          length: 32.0
+          sizeFrom: 3.0
+          sizeTo: 0.5
+          colorFrom: "93a1aa"
+          colorTo: "4a575e00"
+          cone: 360
+        }
+      ]
+    }
+  }
+}
+hasLiquids: true
+consumes: {
+  liquids: [
+    mineral-oil/0.1
+  ]
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff110000"
+      colorTo: "ff4400ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  cobalt-chrome/160
+  steel/300
+  aluminoceramics/220
+  silicon/250
+]
+research: arc

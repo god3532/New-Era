@@ -1,0 +1,42 @@
+type: ItemTurret
+size: 2
+health: 400
+category: turret
+targetAir: true
+targetGround: true
+range: 150
+reload: 20
+recoil: 2
+shake: 1
+shootCone: 20
+rotateSpeed: 8
+outlineColor: "242424"
+outlineRadius: 2
+shootSound: shoot
+ammoTypes: {
+    snow: {
+        type: BasicBulletType
+        speed: 5
+        damage: 12
+        lifetime: 30
+        width: 8
+        height: 8
+        frontColor: ffffff
+        backColor: cceeff
+        hitEffect: hitLiquid
+        despawnEffect: hitLiquid
+        status: slow
+        statusDuration: 120
+        ammoMultiplier: 3
+    }
+}
+requirements: [
+    copper/60
+    lead/40
+    silicon/25
+]
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+}
+research: duo

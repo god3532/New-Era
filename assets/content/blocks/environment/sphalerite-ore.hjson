@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: sphalerite
+variants: 3
+mapColor: 290404

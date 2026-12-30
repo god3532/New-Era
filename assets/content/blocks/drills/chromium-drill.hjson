@@ -1,0 +1,18 @@
+type: Drill
+size: 2
+health: 300
+tier: 3    
+drillTime: 500.0
+rotateSpeed: 2.2
+requirements: [ "copper/60", "chromium/25" ]
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.05
+    optional: true
+    booster: true
+  }
+}
+liquidBoostIntensity: 1.8
+category: production
+research: pneumatic-drill

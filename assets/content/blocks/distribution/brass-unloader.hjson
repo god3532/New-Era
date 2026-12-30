@@ -1,0 +1,11 @@
+type: Unloader
+size: 1
+health: 200
+speed: 4.5
+requirements: [
+  "brass/25"
+  "zinc/15"
+  "silicon/20"
+]
+category: distribution
+research: brass-router

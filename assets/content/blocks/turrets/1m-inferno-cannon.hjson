@@ -1,0 +1,116 @@
+type: ItemTurret
+size: 4
+health: 3200
+range: 270.0
+shootCone: 15.0
+rotateSpeed: 5.0
+shootSound: shootFlamePlasma
+reload: 4.0
+outlineColor: "242424"
+outlineRadius: 4
+targetAir: false
+targetGround: true
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.08
+}
+coolantMultiplier: 20.0
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+ammoTypes: {
+  coal: {
+    type: BasicBulletType
+    speed: 6.5
+    damage: 35
+    lifetime: 45.0
+    ammoMultiplier: 6
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.7
+    frontColor: ff9100
+	backColor: ff9100
+    lightColor: ff5500
+    status: burning
+    statusDuration: 200.0
+    pierce: true
+  }
+  coke: {
+    type: BasicBulletType
+    speed: 5.5
+    damage: 65
+    lifetime: 34.0
+    ammoMultiplier: 4
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.7
+    frontColor: ff5500
+	backColor: ff5500
+    lightColor: ff1100
+    status: burning
+    statusDuration: 360.0
+    pierce: true
+    hitSize: 18.0
+    rangeChange: -83
+  }
+  anthracite: {
+    type: BasicBulletType
+    speed: 4.8
+    damage: 130
+    lifetime: 36.0
+    ammoMultiplier: 2
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.9
+    frontColor: ffffff
+	backColor: ffffff
+    lightColor: ffaa00
+    status: burning
+    statusDuration: 600.0
+    pierce: true
+    hitSize: 28.0
+    splashDamage: 80
+    splashDamageRadius: 36.0
+    rangeChange: -97
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "ff8800ff"
+      progress: heat
+      drawRegion: true
+    }
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "C17A3700"        
+      colorTo: "C17A37FF"      
+      progress: heat          
+      drawRegion: true    
+    }
+  ]
+}
+requirements: [
+  steel/420
+  copper/450
+  titanium/250
+  silicon/210
+]
+category: turret
+research: 1l-heavy-flamethrower

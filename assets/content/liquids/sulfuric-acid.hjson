@@ -1,0 +1,9 @@
+type: Liquid
+color: "8bb82d"
+barColor: "6a8f1f"
+viscosity: 0.65
+flammability: 0.0
+explosiveness: 0.1
+heatCapacity: 0.2
+effect: corroded
+research: sulfur

@@ -1,0 +1,8 @@
+type: Wall
+size: 2
+health: 1600
+requirements: [
+  chromium/32
+]
+category: defense
+research: chromium-wall

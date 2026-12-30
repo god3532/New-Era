@@ -1,0 +1,63 @@
+type: GenericCrafter
+size: 3
+health: 400
+category: crafting
+craftTime: 120.0
+consumes: {
+  power: 6.0
+  items: [
+    alumina/2
+  ]
+  liquids: [
+    water/0.15
+  ]
+}
+outputItem: aluminum/1
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 50.0
+  length: 20.0
+  sizeFrom: 7.0
+  sizeTo: 0.6
+  spin: 2.0
+  colorFrom: "88ddff"
+  colorTo: "3388cc00"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 65.0
+  length: 12.0
+  sizeFrom: 2.5
+  sizeTo: 5.0
+  colorFrom: "d9e8fb38"
+  colorTo: "ffffff00"
+  cone: 6.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "7cd2ff"
+      glowIntensity: 1.1
+      glowScale: 5.0
+    }
+  ]
+}
+requirements: [
+  steel/90
+  invar/50
+  silicon/80
+]
+research: bauxite-refinery

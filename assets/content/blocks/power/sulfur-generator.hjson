@@ -1,0 +1,35 @@
+type: ConsumeGenerator
+size: 2
+health: 410
+category: power
+requirements: [ copper/90, lead/75, silicon/40, steel/60 ]
+powerProduction: 6.0
+itemDuration: 120.0
+consumes: {
+  items: [ { item: sulfur, amount: 4 } ]
+  liquids: [ { liquid: water, amount: 0.18 } ]
+}
+drawer: {
+  type: "DrawMulti"
+  drawers: [
+    {
+      type: "DrawDefault"
+    }
+    {
+      type: "DrawGlowRegion"
+      suffix: "-tor"
+      color: "ffcc00"
+      glowIntensity: 0.8
+    }
+    {
+      type: "DrawParticles"
+      color: "88ccff"
+      alpha: 0.4
+      particles: 5
+      particleLife: 50.0
+      particleSize: 4.0
+      particleRad: 15.0
+    }
+  ]
+}
+research: thorium-reactor

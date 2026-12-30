@@ -1,0 +1,7 @@
+type: LiquidRouter
+size: 1
+health: 50
+liquidCapacity: 50
+requirements: [ "high_quartz/3", "metaglass/2", "lead/2" ]
+category: liquid
+research: quartz-conduit

@@ -1,0 +1,130 @@
+type: ItemTurret
+size: 3
+health: 1850
+category: turret
+targetAir: false
+targetGround: true
+range: 240.0
+reload: 75.0
+recoil: 4.0
+shake: 3.0
+shootCone: 20.0
+rotateSpeed: 3.0
+outlineColor: "242424"
+outlineRadius: 3
+shootSound: shootArtillery
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+ammoTypes: {
+  steel: {
+    type: ArtilleryBulletType
+    speed: 4.5
+    damage: 40
+    lifetime: 55.0
+    width: 12
+    height: 12
+    ammoMultiplier: 2
+    splashDamage: 55
+    splashDamageRadius: 32
+    knockback: 4.5
+    fragBullets: 8
+    fragVelocityMin: 0.5
+    fragVelocityMax: 1.5
+    fragBullet: {
+      type: BasicBulletType
+      speed: 4.0
+      damage: 15
+      lifetime: 8.0
+      width: 4
+      height: 6
+      frontColor: "ffffff"
+      backColor: "989aa4"
+    }
+    frontColor: "ffffff"
+    backColor: "7b7e8a"
+    hitEffect: explosion
+    despawnEffect: explosion
+  }
+  invar: {
+    type: ArtilleryBulletType
+    speed: 5.0
+    damage: 110
+    lifetime: 50.0
+    width: 11
+    height: 14
+    ammoMultiplier: 2
+    splashDamage: 120
+    splashDamageRadius: 20 
+    knockback: 2.0
+    pierce: true
+    pierceCap: 3
+    frontColor: "e1e1e1"
+    backColor: "a3a3a3"
+    hitEffect: hitBulletBig
+    despawnEffect: hitBulletBig
+  }
+  bronze: {
+    type: ArtilleryBulletType
+    speed: 4.0
+    damage: 30
+    lifetime: 62.0
+    width: 13
+    height: 13
+    ammoMultiplier: 3
+    splashDamage: 45
+    splashDamageRadius: 56
+    knockback: 1.5
+    fragBullets: 12
+    fragVelocityMin: 0.8
+    fragVelocityMax: 1.8
+    fragBullet: {
+      type: BasicBulletType
+      speed: 5.0
+      damage: 10
+      lifetime: 12.0
+      width: 5
+      height: 5
+      frontColor: "ffcc66"
+      backColor: "cc7a00"
+    }
+    frontColor: "ffd1a4"
+    backColor: "c68642"
+    hitEffect: flakExplosion
+    despawnEffect: flakExplosion
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "eran-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      
+      color: "ff330000" 
+      colorTo: "ff5500ff" 
+      progress: heat
+      
+      drawRegion: true
+    }
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "B9A32600"
+      colorTo: "B9A326FF"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  steel/90
+  bronze/70
+  cast-iron/110
+  silicon/80
+]
+research: cast-iron-minigun

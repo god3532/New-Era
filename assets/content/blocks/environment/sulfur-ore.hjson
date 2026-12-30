@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: sulfur
+variants: 3
+mapColor: fdf0d5

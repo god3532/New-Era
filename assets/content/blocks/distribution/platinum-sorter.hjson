@@ -1,0 +1,9 @@
+type: Sorter
+size: 1
+health: 280
+requirements: [
+  platinum/3
+  steel/2
+]
+category: distribution
+research: platinum-armored-conveyor

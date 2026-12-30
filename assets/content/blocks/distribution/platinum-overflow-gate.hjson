@@ -1,0 +1,6 @@
+type: OverflowGate
+size: 1
+health: 300
+requirements: [ "platinum/4", "steel/3" ]
+category: distribution
+research: platinum-sorter

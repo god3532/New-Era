@@ -1,0 +1,7 @@
+type: Conveyor
+health: 120
+speed: 0.14
+displayedSpeed: 18.0
+requirements: [ "vanadium/2", "steel/1", "silicon/1" ]
+category: distribution
+research: titanium-conveyor

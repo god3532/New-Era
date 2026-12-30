@@ -1,0 +1,7 @@
+type: LiquidJunction
+size: 1
+health: 100
+liquidCapacity: 30
+requirements: [ "vanadium/2", "metaglass/1" ]
+category: liquid
+research: vanadium-conduit

@@ -1,28 +1,40 @@
-name: Build Mod
+name: Build Cross-Platform Mod
 
-on: [push, pull_request]
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
 
 jobs:
-  buildJar:
+  build:
     runs-on: ubuntu-latest
-
     steps:
-    - uses: actions/checkout@v4
-    - name: Set up PATH
-      run: |
-        echo "${ANDROID_HOME}/build-tools/34.0.0" >> $GITHUB_PATH
-    - name: Set up JDK 17
-      uses: actions/setup-java@v5
-      with:
-        distribution: 'temurin'
-        java-version: 17
-    - name: Build mod jar
-      run: |
-        chmod +x ./gradlew
-        ./gradlew deploy
-    - name: Upload built jar file
-      uses: actions/upload-artifact@v7
-      with:
-        archive: false
-        name: ${{ github.event.repository.name }}
-        path: build/libs/${{ github.event.repository.name }}.jar
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Accept licenses & install Build Tools
+        run: |
+          yes | sdkmanager --licenses
+          sdkmanager "build-tools;34.0.0" "platforms;android-34"
+
+      - name: Build Cross-Platform Jar
+        run: |
+          chmod +x gradlew
+          ./gradlew deploy
+
+      - name: Upload Mod Jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: NewEraMod-CrossPlatform
+          path: |
+            build/libs/*.jar
+            !build/libs/*Desktop.jar

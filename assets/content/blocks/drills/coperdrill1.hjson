@@ -1,0 +1,10 @@
+type: Drill
+size: 1
+health: 80
+tier: 2
+drillTime: 600
+hasPower: false
+drawMineItem: false
+requirements: [ "copper/15", "lead/10" ]
+category: production
+research: pneumatic-drill

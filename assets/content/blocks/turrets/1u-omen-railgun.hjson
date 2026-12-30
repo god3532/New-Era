@@ -1,0 +1,93 @@
+type: ItemTurret
+size: 4
+health: 4800
+category: turret
+targetAir: true
+targetGround: true
+range: 560.0
+reload: 220.0
+recoil: 6.0
+shake: 4.0
+shootCone: 2.0
+rotateSpeed: 2.0
+shootY: 12.0
+outlineColor: "242424"
+outlineRadius: 2
+shootSound: shootForeshadow
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+hasPower: true
+consumes: {
+  power: 9.0
+}
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.06
+  optional: true
+  booster: true
+}
+coolantMultiplier: 11.0
+ammoTypes: {
+  kinetic-uranium: {
+    type: BasicBulletType
+    speed: 12.0
+    damage: 1200
+    lifetime: 47.0
+    width: 12
+    height: 24
+    pierce: true
+    pierceBuilding: true
+    pierceCap: 5
+    knockback: 5.0
+    frontColor: "ffffff"
+    backColor: "39d624"
+    trailColor: "39d624"
+    trailWidth: 4
+    trailLength: 16
+    trailInterval: 2
+    hitEffect: hitBulletBig
+    despawnEffect: hitBulletBig
+    status: melting
+    statusDuration: 300
+    splashDamage: 400
+    splashDamageRadius: 40
+    ammoMultiplier: 1
+    shootEffect: shootTitan
+    smokeEffect: shootSmokeTitan
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ff8800ff"
+      progress: heat
+      drawRegion: true
+    }
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "38D82300"        
+      colorTo: "38D823FF"      
+      progress: heat          
+      drawRegion: true     
+    }
+  ]
+}
+requirements: [
+  steel/300
+  aluminoceramics/200
+  nichrome/150
+  titanium/180
+  silicon/250
+]
+research: 1t-radium-accelerator

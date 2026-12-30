@@ -1,0 +1,6 @@
+type: OverflowGate
+size: 1
+health: 50
+requirements: [ "high_quartz/3", "silicon/2" ]
+category: distribution
+research: quartz-sorter

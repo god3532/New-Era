@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: uranium
+variants: 4
+mapColor: 4CAF50

@@ -1,0 +1,7 @@
+type: Junction
+size: 1
+health: 120
+speed: 30
+requirements: [ "vanadium/2", "steel/1" ]
+category: distribution
+research: vanadium-router

@@ -1,0 +1,10 @@
+type: Wall
+size: 2
+health: 3100 
+requirements: [
+  titanium/18
+  zinc/14
+]
+insulated: true
+category: defense
+research: galvanized-wall

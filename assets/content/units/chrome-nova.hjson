@@ -1,0 +1,41 @@
+type: "mech"
+health: 250
+armor: 4
+speed: 0.9
+hitSize: 8
+rotateSpeed: 8
+accel: 0.08
+drag: 0.06
+outlineColor: "242424"
+outlineRadius: 2
+abilities: [
+  {
+    type: RepairFieldAbility
+    amount: 6
+    reload: 240
+    range: 50
+  }
+]
+weapons: [
+  {
+    name: "nova-chrome-weapon"
+    top: false
+    x: 4
+    y: 2
+    alternate: false
+    reload: 24
+    recoil: 2
+    shootSound: "shootLaser"
+    bullet: {
+      type: LaserBoltBulletType
+      speed: 5.2
+      damage: 13
+      lifetime: 30
+      healPercent: 5
+      collidesTeam: true
+      backColor: "00ff99"
+      frontColor: "ffffff"
+    }
+  }
+]
+research: chrome-flare

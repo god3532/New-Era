@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: graphite
+variants: 3
+mapColor: 4A4A4A

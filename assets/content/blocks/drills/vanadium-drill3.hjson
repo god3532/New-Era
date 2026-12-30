@@ -1,0 +1,20 @@
+type: Drill
+size: 3
+health: 700
+tier: 5
+drillTime: 140
+hasPower: true
+hasLiquids: true
+liquidBoostIntensity: 2.5
+requirements: [ "vanadium/100", "steel/60", "silicon/40" ]
+consumes: {
+  power: 4.5
+  liquid: {
+    liquid: water
+    amount: 0.07
+    booster: true
+    optional: true
+  }
+}
+category: production
+research: cast-iron-drill-huge

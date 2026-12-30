@@ -1,0 +1,59 @@
+type: GenericCrafter
+size: 2
+health: 300
+category: crafting
+craftTime: 150.0
+consumes: {
+  power: 5.0
+  items: [
+    { item: "chromium", amount: 3 }
+    { item: "cobalt", amount: 2 }
+  ]
+}
+outputItem: { item: "cobalt-chrome", amount: 1 }
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 45.0
+  length: 13.0
+  sizeFrom: 5.5
+  sizeTo: 0.5
+  spin: 2.0
+  colorFrom: "7aa2f7"
+  colorTo: "2b4c7e00"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 55.0
+  length: 8.0
+  sizeFrom: 2.0
+  sizeTo: 4.0
+  colorFrom: "d9c5b838"
+  colorTo: "eeeeee00"
+  cone: 5.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    { type: "DrawDefault" }
+    {
+      type: "DrawGlowRegion"
+      suffix: "-tor"
+      color: "ff2200"
+      glowIntensity: 1.15
+      glowScale: 5.0
+    }
+  ]
+}
+requirements: [
+  { item: "chromium", amount: 60 }
+  { item: "cast-iron", amount: 70 }
+  { item: "silicon", amount: 50 }
+]
+research: sulfide-separator

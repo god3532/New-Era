@@ -1,0 +1,6 @@
+type: Sorter
+size: 1
+health: 140
+requirements: [ "brass/2", "zinc/1" ]
+category: distribution
+research: brass-junction

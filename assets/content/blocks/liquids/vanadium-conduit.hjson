@@ -1,0 +1,6 @@
+type: Conduit
+health: 150
+liquidCapacity: 25
+requirements: [ "vanadium/2", "metaglass/1", "steel/1" ]
+category: liquid
+research: conduit

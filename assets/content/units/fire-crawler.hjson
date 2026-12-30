@@ -1,0 +1,52 @@
+type: "legs"
+health: 200
+armor: 5
+speed: 2.9
+hitSize: 8
+rotateSpeed: 5
+accel: 0.08
+drag: 0.06
+flying: false
+hovering: false
+outlineColor: "242424"
+outlineRadius: 4
+legCount: 4
+legLength: 30
+legMoveSpace: 0.8
+legBaseOffset: 2
+legLengthScl: 1.8
+legExtension: 5
+legPairOffset: 2
+legForwardScl: 0.8
+legStraightness: 0.2
+legMaxLength: 1.2
+weapons: [
+  {
+    name: "chrome-crawler-explosion"
+    shootOnDeath: true
+    reload: 24
+    shootCone: 180
+    ejectEffect: "none"
+    shootSound: "explosionCrawler"
+    shootSoundVolume: 0.4
+    x: 0
+    y: 0
+    mirror: false
+    bullet: {
+      type: BulletType
+      collidesTiles: false
+      collides: false
+      rangeOverride: 25
+      hitEffect: pulverize
+      speed: 0
+      splashDamageRadius: 44
+      instantDisappear: true
+      splashDamage: 120
+      buildingDamageMultiplier: 0.68
+      killShooter: true
+      hittable: false
+      collidesAir: true
+    }
+  }
+]
+research: dagger

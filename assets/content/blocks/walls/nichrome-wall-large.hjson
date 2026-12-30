@@ -1,0 +1,21 @@
+type: Wall
+size: 2
+health: 3200
+requirements: [
+  nichrome/16
+  silicon/8
+]
+category: defense
+research: nichrome-wall
+destroyBullet: {
+  type: BasicBulletType
+  damage: 0
+  speed: 0.1
+  lifetime: 1.0
+  hitEffect: blastExplosion
+  despawnEffect: blastExplosion
+  splashDamage: 200
+  splashDamageRadius: 40
+  status: burning
+  statusDuration: 300
+}

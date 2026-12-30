@@ -1,0 +1,67 @@
+type: ItemTurret
+size: 2
+health: 1250
+category: turret
+range: 320.0
+shootCone: 1.0       
+rotateSpeed: 7.5     
+reload: 90.0
+recoil: 3.0
+shake: 2.0
+outlineColor: "242424"
+outlineRadius: 2
+shootSound: shootLaser
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+ammoTypes: {
+  laser-crystal: {
+    type: LaserBulletType
+    damage: 200.0
+    length: 330.0
+    width: 12.0
+    ammoMultiplier: 2
+    colors: [
+      "ff225544", 
+      "ff0044aa", 
+      "ffffff"    
+    ]
+    hitEffect: hitMeltdown
+    despawnEffect: none
+    pierce: true
+    
+    status: burning
+    statusDuration: 80.0
+  }
+}
+hasLiquids: true
+consumes: {
+  liquids: [
+    copper-lubricant/0.08
+  ]
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      
+      color: "ff005500"     
+      colorTo: "ff2266ff"   
+      progress: heat
+      
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  laser-crystal/60
+  steel/120
+  brass/80
+  silicon/130
+]
+research: 1y-discharge-cannon

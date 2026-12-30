@@ -1,0 +1,6 @@
+type: Router
+size: 1
+health: 250
+requirements: [ "platinum/3", "steel/2" ]
+category: distribution
+research: platinum-armored-conveyor

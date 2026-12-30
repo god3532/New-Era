@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: cassiterite
+variants: 3
+mapColor: d4a373

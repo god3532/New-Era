@@ -1,0 +1,62 @@
+type: GenericCrafter
+size: 2
+health: 250
+craftTime: 50
+hasPower: true
+hasItems: true
+consumes: {
+  power: 1.5
+  items: [
+    cassiterite/2
+  ]
+}
+outputItem: { item: "tin", amount: 1 }
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 45.0
+  length: 13.0
+  sizeFrom: 5.5
+  sizeTo: 0.5
+  spin: 2.0
+  colorFrom: "f4d58d"
+  colorTo: "b5832d00"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 55.0
+  length: 8.0
+  sizeFrom: 2.0
+  sizeTo: 4.0
+  colorFrom: "d9c5b838"
+  colorTo: "eeeeee00"
+  cone: 5.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ffaa44"
+      glowIntensity: 1.15
+      glowScale: 5.0
+    }
+  ]
+}
+requirements: [
+  steel/30
+  copper/20
+  silicon/15
+]
+category: crafting
+research: graphite-press

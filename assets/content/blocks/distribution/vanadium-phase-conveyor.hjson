@@ -1,0 +1,13 @@
+type: BufferedItemBridge
+size: 1
+health: 150
+range: 12
+transportTime: 1.2
+arrowPeriod: 0.8
+arrowTimeScl: 2.2
+bufferCapacity: 14
+hasPower: true
+consumes: { power: 0.4 }
+requirements: [ "vanadium/6", "steel/4", "silicon/4" ]
+category: distribution
+research: vanadium-bridge-conveyor

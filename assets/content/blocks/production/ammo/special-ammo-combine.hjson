@@ -1,0 +1,134 @@
+type: hjsonpp.expand.blocks.crafting.MultiRecipeCrafter
+size: 3
+health: 1200
+hasPower: true
+hasItems: true
+hasLiquids: true
+liquidCapacity: 30.0
+category: crafting
+research: acid-synthesizer
+requirements: [
+  "steel/180"
+  "lead/160"
+  "cast-iron/100"
+  "aluminoceramics/90"
+  "cobalt-chrome/70"
+  "silicon/150"
+]
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 50.0
+  length: 20.0
+  sizeFrom: 7.0
+  sizeTo: 0.6
+  spin: 2.0
+  colorFrom: "ff5544"
+  colorTo: "aa110000"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 65.0
+  length: 12.0
+  sizeFrom: 2.5
+  sizeTo: 5.0
+  colorFrom: "d9c5b838"
+  colorTo: "ffffff00"
+  cone: 6.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    { type: DrawDefault }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ffaa22"
+      glowIntensity: 1.15
+      glowScale: 5.0
+    }
+  ]
+}
+
+recipes: [
+  {
+    input: [
+      "sulfur/4"
+      "lead/2"
+      "cobalt-zinc-bullet/1"
+    ]
+    liquidIn: [
+      "sulfuric-acid/0.12"
+    ]
+    output: [
+      "acid-shell/1"
+      "choking-gas-shell/1"
+    ]
+    recipeTime: 60.0
+    powerUse: 3.0
+  }
+  {
+    input: [
+      "lead/4"
+      "zinc/1"
+      "graphite/2"
+    ]
+    liquidIn: [
+      "mineral-oil/0.15"
+    ]
+    output: [
+      "napalm-shell/1"
+      "viscous-shell/1"
+    ]
+    recipeTime: 55.0
+    powerUse: 2.0
+  }
+  {
+    input: [
+      "anthracite/1"
+      "lead/1"
+      "zinc/1"
+    ]
+    output: [
+      "thermite-grease/1"
+    ]
+    recipeTime: 70.0
+    powerUse: 2.5
+  }
+  {
+    input: [
+      "copper/4"
+      "zinc/1"
+      "lead/2"
+    ]
+    liquidIn: [
+      "liquid-sodium/0.15"
+    ]
+    output: [
+      "shock-round/1"
+      "emp-round/1"
+    ]
+    recipeTime: 55.0
+    powerUse: 4.5
+  }
+  {
+    input: [
+      "uranium/2"
+      "uranium-dioxide/1"
+      "steel/1"
+      "titanium-chromium-bullet/1"
+    ]
+    output: [
+      "kinetic-uranium/1"
+      "depleted-uranium-shell/1"
+    ]
+    recipeTime: 140.0
+    powerUse: 7.5
+  }
+]

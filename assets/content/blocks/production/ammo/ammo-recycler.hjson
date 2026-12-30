@@ -1,0 +1,115 @@
+type: hjsonpp.expand.blocks.crafting.MultiRecipeCrafter
+size: 3
+health: 450
+hasPower: true
+hasItems: true
+craftEffect: smeltsmoke
+updateEffect: fireSmoke
+updateEffectChance: 0.05
+category: crafting
+research: buckshot-factory
+requirements: [
+  "steel/50"
+  "brass/30"
+  "silicon/20"
+]
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    { type: DrawDefault }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ff6600"
+      glowIntensity: 0.8
+    }
+  ]
+}
+
+recipes: [
+  {
+    input: [ "standard-buckshot/2" ]
+    output: [ "scrap/1", "copper/1" ]
+    recipeTime: 40.0
+    powerUse: 1.5
+  }
+  {
+    input: [ "heavy-buckshot/2" ]
+    output: [ "scrap/1", "zinc/1" ]
+    recipeTime: 40.0
+    powerUse: 1.5
+  }
+  {
+    input: [ "zinc-copper-bullet/2" ]
+    output: [ "copper/3", "zinc/1" ]
+    recipeTime: 45.0
+    powerUse: 1.8
+  }
+  {
+    input: [ "cobalt-zinc-bullet/2" ]
+    output: [ "cobalt/1", "zinc/1" ]
+    recipeTime: 45.0
+    powerUse: 2.0
+  }
+  {
+    input: [ "titanium-chromium-bullet/2" ]
+    output: [ "chromium/2", "titanium/1" ]
+    recipeTime: 50.0
+    powerUse: 2.2
+  }
+  {
+    input: [ "acid-shell/2" ]
+    output: [ "lead/2", "sulfur/2" ]
+    recipeTime: 50.0
+    powerUse: 2.2
+  }
+  {
+    input: [ "choking-gas-shell/2" ]
+    output: [ "lead/2", "sulfur/2" ]
+    recipeTime: 50.0
+    powerUse: 2.2
+  }
+  {
+    input: [ "napalm-shell/2" ]
+    output: [ "lead/3", "graphite/1" ]
+    recipeTime: 50.0
+    powerUse: 2.0
+  }
+  {
+    input: [ "viscous-shell/2" ]
+    output: [ "lead/3", "graphite/2" ]
+    recipeTime: 50.0
+    powerUse: 2.0
+  }
+  {
+    input: [ "thermite-grease/2" ]
+    output: [ "lead/1", "zinc/1", "coal/2" ]
+    recipeTime: 55.0
+    powerUse: 2.2
+  }
+  {
+    input: [ "shock-round/2" ]
+    output: [ "copper/3", "lead/1" ]
+    recipeTime: 50.0
+    powerUse: 2.5
+  }
+  {
+    input: [ "emp-round/2" ]
+    output: [ "copper/3", "zinc/1" ]
+    recipeTime: 50.0
+    powerUse: 2.5
+  }
+  {
+    input: [ "kinetic-uranium/2" ]
+    output: [ "uranium/2", "steel/1" ]
+    recipeTime: 80.0
+    powerUse: 4.0
+  }
+  {
+    input: [ "depleted-uranium-shell/2" ]
+    output: [ "uranium/1", "titanium/1" ]
+    recipeTime: 80.0
+    powerUse: 4.0
+  }
+]

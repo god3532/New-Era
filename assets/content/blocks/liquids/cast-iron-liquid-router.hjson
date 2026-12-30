@@ -1,0 +1,7 @@
+type: LiquidRouter
+size: 1
+health: 420
+liquidCapacity: 30.0
+requirements: [ "cast-iron/3", "metaglass/2" ]
+category: liquid
+research: cast-iron-conduit

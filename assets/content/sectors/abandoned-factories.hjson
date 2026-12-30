@@ -1,0 +1,12 @@
+{
+  sector: 15
+  planet: "serpulo-fragment"
+  difficulty: 3
+  captureWave: 31
+  alwaysUnlocked: true
+  rules: {
+    winWave: 31      
+    waves: true       
+  }
+  research: core-shard
+}

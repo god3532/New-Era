@@ -1,0 +1,42 @@
+type: com.god353.newera.world.blocks.UpgradableCoreBlock
+size: 8
+health: 22000
+armor: 18
+itemCapacity: 70000
+unitCapModifier: 36
+unitType: era-prime
+isFirstTier: false
+allowSpawn: true
+requiresCoreZone: false
+
+capacityBonuses: [ 0, 1000, 2500, 4000, 5000 ]
+unitCapBonuses: [ 0, 2, 6, 10, 14 ]
+regenPerSecond: [ 0, 15, 35 ]
+turretCounts: [ 0, 1, 2 ]
+
+turretRange: 320.0
+turretReload: 15.0
+turretOffsetScale: 0.34
+turretBullet: {
+  type: BasicBulletType
+  speed: 9.0
+  damage: 75
+  width: 10
+  height: 15
+  lifetime: 36.0
+  frontColor: "ffffff"
+  backColor: "ffd37f"
+  hitEffect: hitBulletBig
+}
+
+requirements: [
+  "cobalt-chrome/800"
+  "aluminoceramics/1000"
+  "niobium/450"
+  "tantalum/300"
+  "upgrade-chip/120"
+  "titanium/600"
+  "silicon/1000"
+]
+category: effect
+research: citadel-core

@@ -1,0 +1,11 @@
+type: Pump
+size: 3
+health: 300
+pumpAmount: 0.35
+hasPower: true
+consumes: {
+  power: 4.0
+}
+requirements: [ "niobium/40", "titanium/30", "silicon/25" ]
+category: liquid
+research: rotary-pump

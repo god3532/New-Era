@@ -1,0 +1,116 @@
+type: ItemTurret
+size: 5
+health: 5500
+category: turret
+targetAir: true
+targetGround: false
+reload: 60.0
+range: 400.0
+recoil: 6.0
+shake: 4.0
+shootCone: 8.0
+rotateSpeed: 3.0
+outlineColor: "242424"
+outlineRadius: 4
+shootSound: shootScatter
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+shootEffect: flakExplosion
+smokeEffect: {
+  type: ParticleEffect
+  particles: 10
+  lifetime: 55.0
+  length: 18.0
+  sizeFrom: 4.0
+  sizeTo: 0.8
+  colorFrom: "a68d8044"
+  colorTo: "54474100"
+}
+coolant: {
+  type: ConsumeLiquid
+  liquid: "graphite-lubricant"
+  amount: 0.05
+}
+coolantMultiplier: 20.0
+ammoTypes: {
+  monel: {
+    type: FlakBulletType
+    speed: 6.8
+    damage: 60
+    lifetime: 55.0
+    width: 14
+    height: 18
+    ammoMultiplier: 8
+    explodeRange: 50
+    splashDamage: 120
+    splashDamageRadius: 68
+    frontColor: "ffffff"
+    backColor: "dca175"
+    mixColorFrom: "bc855e"
+    status: corroded
+    statusDuration: 300.0
+    hitEffect: flakExplosion
+    despawnEffect: flakExplosion
+  }
+  copper: {
+    type: FlakBulletType
+    speed: 7.2
+    damage: 40
+    lifetime: 48.0
+    width: 12
+    height: 15
+    ammoMultiplier: 6
+    explodeRange: 35
+    splashDamage: 80
+    splashDamageRadius: 52
+    frontColor: "ffaa66"
+    backColor: "cc7733"
+    mixColorFrom: "aa5511"
+    hitEffect: flakExplosion
+    despawnEffect: flakExplosion
+  }
+  zinc: {
+    type: FlakBulletType
+    speed: 6.5
+    damage: 80
+    lifetime: 60.0
+    width: 16
+    height: 20
+    ammoMultiplier: 10
+    explodeRange: 55
+    splashDamage: 160
+    splashDamageRadius: 80
+    frontColor: "d4d4d4"
+    backColor: "a0a0a0"
+    mixColorFrom: "6a6a6a"
+    status: slow
+    statusDuration: 200.0
+    hitEffect: flakExplosion
+    despawnEffect: flakExplosion
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "eraf-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "b8a52dff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  monel/300
+  copper/400
+  zinc/150
+  titanium/300
+  silicon/300
+]
+research: 1h-heavy-flak

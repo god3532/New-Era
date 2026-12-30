@@ -1,0 +1,8 @@
+type: LiquidBridge
+size: 1
+health: 70
+range: 4
+liquidCapacity: 35
+requirements: [ "high_quartz/4", "metaglass/2", "lead/2" ]
+category: liquid
+research: quartz-liquid-junction

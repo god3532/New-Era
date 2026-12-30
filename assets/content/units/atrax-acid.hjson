@@ -1,0 +1,52 @@
+type: "legs"
+health: 600
+armor: 4
+speed: 1.0
+hitSize: 14
+isEnemy: true
+playerControllable: true
+outlineColor: "242424"
+outlineRadius: 3
+rotateSpeed: 3.0
+accel: 0.08
+drag: 0.4
+hovering: true
+immunities: ["corroded", "burning", "melting"]
+legCount: 4
+legLength: 9
+legForwardScl: 0.6
+legMoveSpace: 1.4
+legBaseOffset: 4
+legLengthScl: 0.9
+weapons: [
+  {
+    name: "acid-artillery"
+    top: true
+    x: 0
+    y: 0
+    mirror: false
+    reload: 40
+    shootSound: "shootMissile"
+    bullet: {
+      type: MissileBulletType
+      speed: 3.5
+      damage: 45
+      lifetime: 60
+      width: 8
+      height: 12
+      splashDamage: 30
+      splashDamageRadius: 24
+      homingPower: 0.12
+      homingDelay: 15
+      status: corroded
+      statusDuration: 180
+      frontColor: "8bb82d"
+      backColor: "5a7a2a"
+      trailColor: "8bb82d"
+      trailWidth: 2
+      trailLength: 10
+      hitEffect: corrosionVapor
+      despawnEffect: corrosionVapor
+    }
+  }
+]

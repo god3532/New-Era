@@ -1,0 +1,23 @@
+type: UnitFactory
+size: 3
+health: 400
+category: units
+research: additive-reconstructor
+consumes: {
+  power: 2.0
+}
+requirements: [
+  cast-iron/95
+  silicon/70
+  coal/40
+]
+plans: [
+  {
+    unit: fire-crawler
+    time: 600
+    requirements: [
+      steel/40
+      upgrade-chip/3
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+type: ConsumeGenerator
+size: 4
+health: 2000
+category: power
+requirements: [ "titanium/300", "chromium/155", "aluminoceramics/190", "silicon/250", "lead/205" ]
+powerProduction: 25.0
+itemDuration: 180.0
+consumes: {
+  items: [
+    { item: "uranium-dioxide", amount: 1 }
+  ]
+  liquids: [
+    { liquid: "water", amount: 0.8 }
+  ]
+}
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "5bf048"
+      glowIntensity: 1.2
+      glowScale: 8.0
+    }
+    {
+      type: DrawParticles
+      color: "5bf048"
+      alpha: 0.3
+      particles: 8
+      particleLife: 60.0
+      particleSize: 5.0
+      particleRad: 35.0
+    }
+  ]
+}
+research: impact-reactor

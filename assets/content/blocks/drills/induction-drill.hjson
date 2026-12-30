@@ -1,0 +1,20 @@
+type: Drill
+size: 3
+health: 450
+tier: 5
+drillTime: 140
+hasPower: true
+hasLiquids: true
+consumes: {
+  power: 9.0
+  liquid: {
+    liquid: copper-lubricant
+    amount: 0.04
+    booster: true
+    optional: true
+  }
+}
+liquidBoostIntensity: 2.5
+requirements: [ "copper-graphite-alloy/180", "silicon/95", "chromium/80" ]
+category: production
+research: chromium-drill

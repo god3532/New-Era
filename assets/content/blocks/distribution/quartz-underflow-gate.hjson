@@ -1,0 +1,7 @@
+type: OverflowGate
+size: 1
+health: 50
+invert: true
+requirements: [ "high_quartz/3", "silicon/2" ]
+category: distribution
+research: quartz-overflow-gate

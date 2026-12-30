@@ -1,0 +1,41 @@
+type: ConsumeGenerator
+size: 2
+health: 480
+category: power
+powerProduction: 8.5
+liquidCapacity: 20.0
+hasLiquids: true
+hasPower: true
+consumes: {
+  liquids: [
+    { liquid: "mineral-oil", amount: 0.08 }
+  ]
+}
+generateEffect: generatespark
+effectChance: 0.05
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawParticles
+      color: "1f1f1f"
+      alpha: 0.60
+      particles: 12
+      particleLife: 70.0
+      particleSize: 4.2
+      particleRad: 12.0
+      fadeMargin: 0.4
+      reverse: true
+    }
+  ]
+}
+requirements: [
+  "steel/80"
+  "bronze/60"
+  "cast-iron/50"
+  "silicon/45"
+]
+research: oil-extractor1

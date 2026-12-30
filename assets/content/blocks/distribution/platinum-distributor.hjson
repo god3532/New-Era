@@ -1,0 +1,6 @@
+type: Router
+size: 2
+health: 500
+requirements: [ "platinum/12", "steel/8", "graphite/4" ]
+category: distribution
+research: platinum-router

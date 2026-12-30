@@ -1,0 +1,6 @@
+type: Conduit
+health: 60
+liquidCapacity: 30
+requirements: [ "high_quartz/2", "metaglass/1", "lead/1" ]
+category: liquid
+research: conduit

@@ -1,0 +1,24 @@
+type: Wall
+size: 4
+health: 19000
+armor: 30
+requirements: [
+  uranium/60
+  aluminoceramics/80
+  titanium/40
+]
+insulated: true
+category: defense
+research: uranium-dioxide-factory
+destroyBullet: {
+  type: BasicBulletType
+  damage: 0
+  speed: 0.1
+  lifetime: 1.0
+  hitEffect: corrosionVapor
+  despawnEffect: corrosionVapor
+  splashDamage: 500
+  splashDamageRadius: 50
+  status: corroded
+  statusDuration: 600
+}

@@ -1,0 +1,9 @@
+type: Liquid
+color: "d9e8fb"
+barColor: "a0bcd3"
+viscosity: 0.35
+flammability: 0.8
+explosiveness: 0.9
+heatCapacity: 2.8
+effect: melting
+research: water

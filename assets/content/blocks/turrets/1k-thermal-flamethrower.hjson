@@ -1,0 +1,106 @@
+type: ItemTurret
+size: 2
+health: 850
+range: 190.0
+shootCone: 25.0
+rotateSpeed: 7.0
+shootSound: shootFlame
+reload: 5.0
+outlineColor: "242424"
+outlineRadius: 3
+targetAir: false
+targetGround: true
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.04
+}
+coolantMultiplier: 20.0
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+ammoTypes: {
+  coal: {
+    type: BasicBulletType
+    speed: 5.5
+    damage: 15
+    lifetime: 35.0
+    ammoMultiplier: 4
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.5
+    frontColor: ff9100
+	backColor: ff9100
+    lightColor: ff5500
+    status: burning
+    statusDuration: 120.0
+    pierce: true
+  }
+  coke: {
+    type: BasicBulletType
+    speed: 4.8
+    damage: 32
+    lifetime: 26.0
+    ammoMultiplier: 2
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.5
+    frontColor: ff5500
+	backColor: ff5500
+    lightColor: ff1100
+    status: burning
+    statusDuration: 240.0
+    pierce: true
+    hitSize: 10.0
+    rangeChange: -65
+  }
+  anthracite: {
+    type: BasicBulletType
+    speed: 4.2
+    damage: 75
+    lifetime: 28.0
+    ammoMultiplier: 1
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.7
+    frontColor: ffffff
+	backColor: ffffff
+    lightColor: ffaa00
+    status: burning
+    statusDuration: 360.0
+    pierce: true
+    hitSize: 18.0
+    splashDamage: 30
+    splashDamageRadius: 24.0
+    rangeChange: -72
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "ff8800ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  copper/90
+  lead/60
+  cast-iron/70
+]
+category: turret
+research: 1j-light-flamethrower

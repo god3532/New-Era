@@ -1,0 +1,57 @@
+type: GenericCrafter
+size: 3
+health: 650
+category: crafting
+craftTime: 80.0
+hasPower: true
+hasItems: true
+consumes: {
+  power: 2.1
+  items: [
+    { item: "scrap", amount: 4 }
+    { item: "coke", amount: 1 }
+  ]
+}
+outputItem: { item: "cast-iron", amount: 1 }
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 50.0
+  length: 20.0
+  sizeFrom: 7.0
+  sizeTo: 0.6
+  spin: 2.0
+  colorFrom: "ff7733"
+  colorTo: "99220000"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 70.0
+  length: 12.0
+  sizeFrom: 2.5
+  sizeTo: 5.0
+  colorFrom: "2a2a2a38"
+  colorTo: "1a1a1a00"
+  cone: 8.0
+}
+updateEffectChance: 0.03
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    { type: "DrawDefault" }
+    {
+      type: "DrawGlowRegion"
+      suffix: "-heat"
+      color: "ff5500"
+      glowIntensity: 1.2
+      glowScale: 5.0
+    }
+  ]
+}
+requirements: [ "copper/290", "lead/80", "silicon/70" ]
+research: coke-oven

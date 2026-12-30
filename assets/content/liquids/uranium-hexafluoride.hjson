@@ -1,0 +1,8 @@
+type: liquid
+color: "6B8E6B"
+heatCapacity: 0.4
+viscosity: 0.2
+temperature: 0.1
+flammability: 0.0
+explosiveness: 0.2
+research: uranium

@@ -1,0 +1,59 @@
+type: GenericCrafter
+size: 2
+health: 260
+category: crafting
+craftTime: 85.0
+consumes: {
+  power: 2.5
+  items: [
+    scrap/2
+    nickel/1
+  ]
+}
+outputItem: invar/1
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 45.0
+  length: 13.0
+  sizeFrom: 5.5
+  sizeTo: 0.5
+  spin: 2.0
+  colorFrom: "ff8844"
+  colorTo: "cc330000"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 55.0
+  length: 8.0
+  sizeFrom: 2.0
+  sizeTo: 4.0
+  colorFrom: "d9c5b838"
+  colorTo: "eeeeee00"
+  cone: 5.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    DrawDefault
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ff5500"
+      glowIntensity: 1.1
+      glowScale: 5.0
+    }
+  ]
+}
+requirements: [
+  chromium/40
+  cast-iron/50
+  silicon/30
+]
+research: sulfide-separator

@@ -1,0 +1,7 @@
+type: Junction
+size: 1
+health: 300
+speed: 30
+requirements: [ "platinum/3", "steel/2", "graphite/1" ]
+category: distribution
+research: platinum-router

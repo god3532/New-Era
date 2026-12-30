@@ -1,0 +1,175 @@
+type: hjsonpp.expand.blocks.defense.ModeTurret
+size: 4
+health: 3400
+range: 160.0
+shootCone: 45.0
+rotateSpeed: 3.5
+shootSound: shootRipple
+reload: 40.0
+ammoUseEffect: casing3
+
+turretModes: [
+  {
+    name: "assault"
+    reloadMultiplier: 1.5
+    accuracyMultiplier: 0.55
+    rangeChange: -35
+    barColor: "ff4444ff"
+    path: "new_era"
+    modeSound: shootRipple
+    modePattern: {
+      type: ShootAlternate
+      barrels: 2
+      shots: 1
+      spread: 7
+    }
+    modeAmmoTypes: {
+      standard-buckshot: {
+        type: BasicBulletType
+        speed: 7.5
+        damage: 90
+        width: 14
+        height: 20
+        lifetime: 8.0
+        shootEffect: shootBigSmoke
+        hitEffect: none
+        fragBullets: 14
+        fragVelocityMin: 0.6
+        fragVelocityMax: 1.3
+        fragSpread: 38.0
+        fragBullet: {
+          type: BasicBulletType
+          speed: 6.0
+          damage: 24
+          lifetime: 12.0
+          width: 5
+          height: 8
+          frontColor: "ffffff"
+          backColor: "e2a25d"
+          status: burning
+          statusDuration: 150.0
+          hitEffect: hitFlameSmall
+        }
+      }
+      heavy-buckshot: {
+        type: BasicBulletType
+        speed: 8.0
+        damage: 130
+        width: 16
+        height: 24
+        lifetime: 8.0
+        shootEffect: shootBigSmoke
+        hitEffect: none
+        fragBullets: 20
+        fragVelocityMin: 0.5
+        fragVelocityMax: 1.4
+        fragSpread: 42.0
+        fragBullet: {
+          type: BasicBulletType
+          speed: 6.5
+          damage: 34
+          lifetime: 13.0
+          width: 6
+          height: 10
+          frontColor: "ffffff"
+          backColor: "d0d7de"
+          status: blasted
+          statusDuration: 200.0
+          pierce: true
+          pierceCap: 2
+          hitEffect: hitBulletSmall
+        }
+      }
+    }
+  }
+  {
+    name: "sniper"
+    reloadMultiplier: 0.45
+    accuracyMultiplier: 2.2
+    rangeChange: 90
+    ammoUseChange: 1
+    barColor: "44ff44ff"
+    path: "new_era"
+    modeSound: shootSpectre
+    modePattern: {
+      type: ShootAlternate
+      barrels: 2
+      shots: 1
+      spread: 7
+    }
+  }
+]
+
+outlineColor: "242424"
+outlineRadius: 4
+targetAir: false
+targetGround: true
+
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff330000"
+      colorTo: "ff7700ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+ammoTypes: {
+  standard-buckshot: {
+    type: BasicBulletType
+    speed: 13.5
+    damage: 280
+    width: 12
+    height: 28
+    lifetime: 18.5
+    frontColor: "ffffff"
+    backColor: "e2a25d"
+    trailColor: "e2a25d"
+    trailWidth: 2.5
+    trailLength: 10
+    pierce: true
+    pierceCap: 3
+    pierceArmor: true
+    status: burning
+    statusDuration: 180.0
+    shootEffect: shootBig
+    hitEffect: hitBulletBig
+  }
+  heavy-buckshot: {
+    type: BasicBulletType
+    speed: 14.5
+    damage: 420
+    splashDamage: 75
+    splashDamageRadius: 24.0
+    width: 14
+    height: 32
+    lifetime: 17.5
+    frontColor: "ffffff"
+    backColor: "e2a25d"
+    trailColor: "e2a25d"
+    trailWidth: 3.0
+    trailLength: 12
+    pierce: true
+    pierceCap: 4
+    pierceArmor: true
+    status: blasted
+    statusDuration: 240.0
+    shootEffect: shootBig
+    hitEffect: blastExplosion
+  }
+}
+
+category: turret
+research: salvo
+requirements: [
+  copper-graphite-alloy/80
+  chromium/60
+  titanium/90
+  zinc/50
+]

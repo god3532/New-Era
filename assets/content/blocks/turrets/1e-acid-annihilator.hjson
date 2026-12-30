@@ -1,0 +1,299 @@
+type: ItemTurret
+size: 5
+health: 6000
+category: turret
+targetAir: true
+targetGround: true
+range: 340.0
+reload: 50.0
+recoil: 5.5
+recoilTime: 30.0
+shake: 3.5
+shootCone: 10.0
+rotateSpeed: 2.5
+shootY: 16.0
+shootWarmupSpeed: 0.08
+ammoUseEffect: casing3
+ammoEjectBack: 10.0
+outlineColor: "242424"
+outlineRadius: 3
+shootSound: shootRipple
+
+shoot: {
+  type: ShootBarrel
+  shots: 2
+  shotDelay: 0
+  barrels: [
+    -10.5, 0.0, 0
+     10.5, 0.0, 0
+  ]
+}
+
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.08
+  optional: true
+  booster: true
+}
+coolantMultiplier: 3.5
+
+ammoTypes: {
+  acid-shell: {
+    type: BasicBulletType
+    speed: 6.8
+    damage: 200
+    lifetime: 50.0
+    width: 16
+    height: 22
+    frontColor: "e6ff99"
+    backColor: "8bb82d"
+    trailColor: "8bb82d"
+    trailWidth: 4.0
+    trailLength: 16
+    splashDamage: 120
+    splashDamageRadius: 50
+    status: corroded
+    statusDuration: 480
+    homingPower: 0.06
+    homingDelay: 15
+    shootEffect: {
+      type: MultiEffect
+      effects: [
+        {
+          type: ParticleEffect
+          particles: 14
+          lifetime: 22
+          length: 38
+          cone: 25
+          line: true
+          strokeFrom: 2.5
+          strokeTo: 0.2
+          colorFrom: "d4ff66"
+          colorTo: "6b8e2300"
+        }
+        {
+          type: WaveEffect
+          lifetime: 14
+          sizeFrom: 2
+          sizeTo: 20
+          strokeFrom: 3.0
+          strokeTo: 0
+          colorFrom: "a8e038"
+          colorTo: "6b8e2300"
+        }
+      ]
+    }
+    trailChance: 0.75
+    trailEffect: {
+      type: ParticleEffect
+      particles: 2
+      lifetime: 24
+      length: 8
+      sizeFrom: 3.5
+      sizeTo: 0.5
+      colorFrom: "8bb82daa"
+      colorTo: "55771100"
+    }
+    hitEffect: {
+      type: MultiEffect
+      effects: [
+        corrosionVapor
+        {
+          type: WaveEffect
+          lifetime: 18
+          sizeFrom: 4
+          sizeTo: 50
+          strokeFrom: 4.0
+          strokeTo: 0
+          colorFrom: "a8e038"
+          colorTo: "55771100"
+        }
+        {
+          type: ParticleEffect
+          particles: 24
+          lifetime: 35
+          length: 55
+          sizeFrom: 5.0
+          sizeTo: 1.0
+          colorFrom: "c4ff4d"
+          colorTo: "4a6b1100"
+        }
+      ]
+    }
+    despawnEffect: corrosionVapor
+  }
+
+  choking-gas-shell: {
+    type: BasicBulletType
+    speed: 6.2
+    damage: 100
+    lifetime: 54.0
+    width: 14
+    height: 18
+    splashDamage: 60
+    splashDamageRadius: 100
+    frontColor: "ffffff"
+    backColor: "c2c29d"
+    trailColor: "c2c29d"
+    trailWidth: 3.5
+    trailLength: 14
+    status: slow
+    statusDuration: 360
+    rangeChange: -40
+    homingPower: 0.08
+    homingDelay: 10
+    shootEffect: {
+      type: MultiEffect
+      effects: [
+        {
+          type: ParticleEffect
+          particles: 16
+          lifetime: 26
+          length: 40
+          cone: 30
+          sizeFrom: 4.5
+          sizeTo: 1.0
+          colorFrom: "dcdcb888"
+          colorTo: "9e9e7a00"
+        }
+        {
+          type: WaveEffect
+          lifetime: 15
+          sizeFrom: 2
+          sizeTo: 22
+          strokeFrom: 2.5
+          strokeTo: 0
+          colorFrom: "c2c29d"
+          colorTo: "9e9e7a00"
+        }
+      ]
+    }
+    hitEffect: {
+      type: MultiEffect
+      effects: [
+        {
+          type: ParticleEffect
+          particles: 45
+          lifetime: 160.0
+          length: 85.0
+          sizeFrom: 15.0
+          sizeTo: 2.0
+          colorFrom: "c2c29d33"
+          colorTo: "9e9e7a00"
+        }
+        {
+          type: WaveEffect
+          lifetime: 25
+          sizeFrom: 8
+          sizeTo: 100
+          strokeFrom: 3.5
+          strokeTo: 0
+          colorFrom: "c2c29d88"
+          colorTo: "9e9e7a00"
+        }
+      ]
+    }
+    despawnEffect: {
+      type: ParticleEffect
+      particles: 12
+      lifetime: 80.0
+      length: 24.0
+      sizeFrom: 6.0
+      sizeTo: 1.5
+      colorFrom: "c2c29d22"
+      colorTo: "9e9e7a00"
+    }
+  }
+
+  viscous-shell: {
+    type: BasicBulletType
+    speed: 6.8
+    damage: 30
+    lifetime: 52.0
+    width: 16
+    height: 20
+    frontColor: "8a9199"
+    backColor: "393e46"
+    trailColor: "393e46"
+    trailWidth: 4.5
+    trailLength: 14
+    splashDamage: 10
+    splashDamageRadius: 35
+    status: slow
+    statusDuration: 900
+    rangeChange: -20
+    homingPower: 0.05
+    homingDelay: 20
+    shootEffect: {
+      type: ParticleEffect
+      particles: 12
+      lifetime: 24
+      length: 32
+      cone: 25
+      sizeFrom: 4.0
+      sizeTo: 0.8
+      colorFrom: "5a5a4a99"
+      colorTo: "2a2a2200"
+    }
+    hitEffect: {
+      type: MultiEffect
+      effects: [
+        {
+          type: ParticleEffect
+          particles: 35
+          lifetime: 130.0
+          length: 50.0
+          sizeFrom: 11.0
+          sizeTo: 1.5
+          colorFrom: "5a5a4a77"
+          colorTo: "2a2a2200"
+        }
+        {
+          type: WaveEffect
+          lifetime: 16
+          sizeFrom: 3
+          sizeTo: 35
+          strokeFrom: 3.0
+          strokeTo: 0
+          colorFrom: "6a6a5a"
+          colorTo: "2a2a2200"
+        }
+      ]
+    }
+  }
+}
+
+drawer: {
+  type: DrawTurret
+  basePrefix: "erac-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "E08A2E33"
+      colorTo: "FF9922FF"
+      progress: warmup
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ff7700ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+
+requirements: [
+  steel/400
+  monel/300
+  titanium/250
+  aluminoceramics/200
+  silicon/350
+]
+research: 1d-corrosion-howitzer

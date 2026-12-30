@@ -1,0 +1,7 @@
+type: OverflowGate
+size: 1
+health: 160
+invert: true
+requirements: [ "brass/3", "zinc/2" ]
+category: distribution
+research: brass-overflow-gate

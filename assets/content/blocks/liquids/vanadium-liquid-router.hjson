@@ -1,0 +1,7 @@
+type: LiquidRouter
+size: 1
+health: 120
+liquidCapacity: 40
+requirements: [ "vanadium/3", "metaglass/2", "steel/2" ]
+category: liquid
+research: vanadium-conduit

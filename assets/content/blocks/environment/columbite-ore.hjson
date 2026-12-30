@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: columbite
+variants: 3
+mapColor: 8B6B4A

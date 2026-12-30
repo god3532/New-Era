@@ -1,0 +1,6 @@
+type: OverflowGate
+size: 1
+health: 120
+requirements: [ "vanadium/3", "steel/2" ]
+category: distribution
+research: vanadium-sorter

@@ -1,0 +1,48 @@
+type: PowerTurret
+size: 2
+health: 1200
+range: 170
+shootY: 6
+consumes: {
+  power: 8.5
+}
+
+reload: 45
+shootWarmupSpeed: 0.08
+linearWarmup: true
+shootSound: shootArc
+recoil: 2
+shake: 2
+outlineColor: "242424"
+outlineRadius: 2
+shootType: {
+  type: LightningBulletType
+  damage: 65
+  lightningLength: 18
+  lightningLengthRand: 10
+  lightningColor: "76deef"
+  status: shocked
+  statusDuration: 60
+}
+requirements: [
+  steel/120
+  brass/90
+  silicon/140
+]
+category: turret
+research: arc
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff000000"
+      colorTo: "ff2200ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}

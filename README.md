@@ -1,39 +1,41 @@
-# Mindustry Java Mod Template
-A Java Mindustry mod template that works on Android and PC. The Kotlin version of this mod can be seen [here](https://github.com/Anuken/MindustryKotlinModTemplate).
+# New Era (Mindustry v8 Mod)
 
-## Building for Desktop Testing
+**Language / Язык:** [English](#english) | [Русский](#русский)
 
-1. Install JDK **17**.
-2. Run `gradlew jar` [1].
-3. Your mod jar will be in the `build/libs` directory. **Only use this version for testing on desktop. It will not work with Android.**
-To build an Android-compatible version, you need the Android SDK. You can either let Github Actions handle this, or set it up yourself. See steps below.
+---
 
-## Building through Github Actions
+## English
 
-This repository is set up with Github Actions CI to automatically build the mod for you every commit. This requires a Github repository, for obvious reasons.
-To get a jar file that works for every platform, do the following:
-1. Make a Github repository with your mod name, and upload the contents of this repo to it. Perform any modifications necessary, then commit and push. 
-2. Check the "Actions" tab on your repository page. Select the most recent commit in the list. If it completed successfully, there should be a download link under the "Artifacts" section. 
-3. Click the download link (should be the name of your repo). This will download a **zipped jar** - **not** the jar file itself [2]! Unzip this file and import the jar contained within in Mindustry. This version should work both on Android and Desktop.
+**New Era** is a large-scale content and mechanics expansion for **Mindustry v8 (build 158+)** that deepens industrial production chains, base defense, and planetary exploration.
 
-## Building Locally
+### Key Features
+* **Deep Metallurgy & Chemistry:** Mine over a dozen new ores (bauxite, uranium, platinum, quartz, chromium, etc.) and refine them through multi-stage smelting, electrolysis, and chemical synthesis into advanced alloys like nichrome, monel, invar, and aluminoceramics.
+* **Upgradable Cores & Turrets:** Enhance your core blocks, core units, and defensive turrets using custom upgrade modules and a dedicated in-game upgrade menu.
+* **Tactical Turrets & Ammo System:** Construct over 40 new turrets—from flak cannons and acid sprayers to railguns and black-hole/laser weapons. Switch firing modes on advanced turrets and produce specialized ammunition (EMP, depleted uranium, napalm, buckshot, and more).
+* **Expanded Logistics & Power:** Transport resources using tiered brass, vanadium, quartz, platinum, and induction conveyors/conduits, powered by new solar panels, batteries, and uranium reactors.
+* **New Units & Sectors:** Deploy custom ground and air units, battle unique bosses, and conquer new planetary sectors.
 
-Building locally takes more time to set up, but shouldn't be a problem if you've done Android development before.
-1. Download the Android SDK, unzip it and set the `ANDROID_HOME` environment variable to its location.
-2. Make sure you have API level 30 installed, as well as any recent version of build tools (e.g. 30.0.1)
-3. Add a build-tools folder to your PATH. For example, if you have `30.0.1` installed, that would be `$ANDROID_HOME/build-tools/30.0.1`.
-4. Run `gradlew deploy`. If you did everything correctlly, this will create a jar file in the `build/libs` directory that can be run on both Android and desktop. 
+### Installation
+1. Open **Mindustry v8** (build 158 or newer).
+2. Go to **Mods** -> **Mod Browser**.
+3. Search for `New Era` and click **Install**.
+*(Alternatively, download the latest `.jar` file from the [Releases](../../releases) page and place it into your Mindustry `mods` folder).*
 
-## Adding Dependencies
+---
 
-Please note that all dependencies on Mindustry, Arc or its submodules **must be declared as compileOnly in Gradle**. Never use `implementation` for core Mindustry or Arc dependencies. 
+## Русский
 
-- `implementation` **places the entire dependency in the jar**, which is, in most mod dependencies, very undesirable. You do not want the entirety of the Mindustry API included with your mod.
-- `compileOnly` means that the dependency is only around at compile time, and not included in the jar.
+**New Era** — это масштабное контент- и механик-расширение для **Mindustry v8 (билд 158+)**, которое углубляет производственные цепочки, оборону базы и исследование планет.
 
-Only use `implementation` if you want to package another Java library *with your mod*, and that library is not present in Mindustry already.
+### Основные особенности
+* **Глубокая металлургия и химия:** Добывайте более десятка новых руд (бокситы, уран, платину, кварц, хром и др.) и перерабатывайте их через многоступенчатую плавку, электролиз и химический синтез в продвинутые сплавы — нихром, монель, инвар и алюмокерамику.
+* **Система прокачки ядер и турелей:** Улучшайте блоки ядра, юнитов ядра и защитные турели с помощью специальных модулей и встроенного меню улучшений.
+* **Тактические турели и система боеприпасов:** Стройте более 40 новых турелей — от зениток и кислотных распылителей до рельсотронов и лазерного/гравитационного оружия. Переключайте режимы стрельбы на продвинутых турелях и производите специальные снаряды (ЭМИ, обеднённый уран, напалм, картечь и др.).
+* **Расширенная логистика и энергетика:** Транспортируйте ресурсы по многоуровневым латунным, ванадиевым, кварцевым, платиновым и индукционным конвейерам и трубам, питая базу от новых солнечных панелей, батарей и урановых реакторов.
+* **Новые юниты и сектора:** Создавайте уникальных наземных и воздушных юнитов, сражайтесь с боссами и захватывайте новые планетарные сектора.
 
---- 
-
-*[1]* *On Linux/Mac it's `./gradlew`, but if you're using Linux I assume you know how to run executables properly anyway.*  
-*[2]: Yes, I know this is stupid. It's a Github UI limitation - while the jar itself is uploaded unzipped, there is currently no way to download it as a single file.*
+### Установка
+1. Запустите **Mindustry v8** (билд 158 или новее).
+2. Перейдите в **Моды** -> **Браузер модов**.
+3. Найдите в поиске `New Era` и нажмите **Установить**.
+*(Также можно скачать готовый `.jar`-файл со страницы [Releases](../../releases) и вручную закинуть его в папку `mods` вашей игры).*

@@ -1,0 +1,7 @@
+type: SolarGenerator
+size: 1
+health: 320
+powerProduction: 0.19
+requirements: [ "lead/10", "silicon/15", "chromium/10" ]
+category: power
+research: solar-panel

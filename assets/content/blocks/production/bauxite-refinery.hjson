@@ -1,0 +1,53 @@
+type: GenericCrafter
+size: 2
+health: 220
+category: crafting
+craftTime: 100.0
+consumes: {
+  power: 2.5
+  items: [
+    { item: "bauxite", amount: 2 }
+  ]
+}
+outputItem: { item: "alumina", amount: 1 }
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 45.0
+  length: 13.0
+  sizeFrom: 5.5
+  sizeTo: 0.5
+  spin: 2.0
+  colorFrom: "ffaa44"
+  colorTo: "ff440000"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 55.0
+  length: 8.0
+  sizeFrom: 2.0
+  sizeTo: 4.0
+  colorFrom: "d9c5b838"
+  colorTo: "eeeeee00"
+  cone: 5.0
+}
+updateEffectChance: 0.02
+drawer: {
+  type: DrawMulti
+  drawers: [
+    { type: "DrawDefault" }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ff6600"
+      glowIntensity: 1.2
+      glowScale: 4.5
+    }
+  ]
+}
+
+requirements: [ "steel/40", "brass/40" ]
+research: zinc-smelter

@@ -1,0 +1,36 @@
+type: Drill
+size: 2
+health: 800
+drillTime: 320.0
+tier: 4        
+requirements: [ "cast-iron/60", "silicon/30" ]
+consumes: {
+  power: 2.0
+  liquids: [
+    {liquid: "graphite-lubricant", amount: 0.05}
+  ]
+}
+liquidBoostIntensity: 1.4
+destroyBullet: {
+  type: BasicBulletType
+  damage: 0
+  speed: 0.1
+  lifetime: 1.0
+  hitEffect: blastExplosion
+  despawnEffect: blastExplosion
+  splashDamage: 250    
+  splashDamageRadius: 40.0 
+  fragBullets: 12
+  fragBullet: {
+    type: BasicBulletType
+    speed: 5.5
+    damage: 45
+    lifetime: 18.0
+    width: 6
+    height: 14
+    frontColor: 7a7a7a
+    backColor: 3a3a3a
+  }
+}
+category: production
+research: laser-drill

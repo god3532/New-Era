@@ -1,0 +1,17 @@
+type: OverdriveProjector
+size: 3
+health: 400
+range: 150
+speedBoost: 2.2
+useTime: 300
+hasPower: true
+hasLiquids: true
+consumes: {
+  power: 15.0
+  liquids: [
+    cryofluid/0.1
+  ]
+}
+requirements: [ "lithium/50", "niobium/30", "silicon/40" ]
+category: effect
+research: overdrive-dome

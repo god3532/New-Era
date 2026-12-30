@@ -1,0 +1,38 @@
+type: "flying"
+health: 350
+armor: 1
+speed: 2.5
+hitSize: 8
+flying: true
+isEnemy: true
+playerControllable: true
+outlineColor: "242424"
+outlineRadius: 4
+immunities: [
+    "corroded"
+]
+weapons: [
+  {
+    name: "acid-spray2"
+    top: true
+    x: -5
+    y: 2
+	mirror: false
+    reload: 15
+    shootSound: "shoot"
+    bullet: {
+      type: BasicBulletType
+      speed: 4.5
+      damage: 9
+      lifetime: 30
+      width: 6
+      height: 8
+      status: corroded
+      statusDuration: 120
+      hitEffect: corrosionVapor
+      despawnEffect: corrosionVapor
+      frontColor: "8bb82d"
+      backColor: "5a7a2a"
+    }
+  }
+]

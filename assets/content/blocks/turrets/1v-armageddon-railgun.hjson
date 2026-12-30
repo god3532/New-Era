@@ -1,0 +1,90 @@
+type: ItemTurret
+size: 5
+health: 6500
+category: turret
+range: 640.0
+targetAir: true
+targetGround: true
+reload: 240.0
+recoil: 3.0         
+shake: 2.0          
+shootCone: 1.0
+rotateSpeed: 0.8
+shootY: 28.0
+outlineColor: "242424"
+outlineRadius: 3
+shootSound: shootScathe
+shoot: {
+  type: ShootPattern
+  shots: 1
+  firstShotDelay: 80.0 
+}
+ammoTypes: {
+  uranium: {
+    type: ShrapnelBulletType
+    damage: 1200
+    length: 650.0
+    width: 28.0
+    ammoMultiplier: 1
+    toColor: "73f069"
+    shootEffect: titanExplosionLarge
+    smokeEffect: heatReactorSmoke
+    hitEffect: scatheExplosionSmall
+    despawnEffect: scatheExplosionSmall
+    status: melting
+    statusDuration: 400.0
+  }
+  uranium-dioxide: {
+    type: ShrapnelBulletType
+    damage: 900
+    length: 650.0
+    width: 24.0
+    ammoMultiplier: 1
+    toColor: "a0ffd0"
+    shootEffect: titanExplosionLarge
+    smokeEffect: heatReactorSmoke
+    hitEffect: flakExplosionBig
+    despawnEffect: flakExplosionBig
+    status: melting
+    statusDuration: 300.0
+  }
+}
+hasLiquids: true
+consumes: {
+  power: 32.0
+  liquids: [
+    liquid-sodium/0.25
+  ]
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "36D82100"
+      colorTo: "36D821FF"
+      progress: heat
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ffffccff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  uranium-dioxide/220
+  cobalt-chrome/300
+  aluminoceramics/350
+  nichrome/250
+  silicon/500
+]
+research: 1t-radium-accelerator

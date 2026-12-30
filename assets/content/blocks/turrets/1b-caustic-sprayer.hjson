@@ -1,0 +1,100 @@
+type: ItemTurret
+size: 2
+health: 1100
+category: turret
+targetAir: true
+targetGround: true
+range: 160.0
+reload: 15.0
+recoil: 1.5
+shootCone: 35.0
+rotateSpeed: 6.0
+outlineColor: "242424"
+outlineRadius: 3
+shootSound: shootDiffuse
+shoot: {
+  type: ShootSpread
+  shots: 3
+  spread: 4.0
+}
+ammoTypes: {
+  acid-shell: {
+    type: BasicBulletType
+    speed: 5.5
+    damage: 25
+    lifetime: 30.0
+    width: 8
+    height: 11
+    trailColor: "8bb82d"
+    trailWidth: 2
+    trailLength: 6
+    hitEffect: corrosionVapor
+    despawnEffect: corrosionVapor
+    status: corroded
+    statusDuration: 180.0
+  }
+  choking-gas-shell: {
+    type: BasicBulletType
+    speed: 6.0
+    damage: 15
+    lifetime: 27.0
+    width: 7
+    height: 10
+    splashDamage: 12
+    splashDamageRadius: 48
+    frontColor: "ffffff"
+    backColor: "c2c29d"
+    hitEffect: {
+      type: ParticleEffect
+      particles: 19          
+      lifetime: 80.0       
+      length: 50.0        
+      sizeFrom: 7.5       
+      sizeTo: 0.8         
+      colorFrom: "c2c29d33"
+      colorTo: "9e9e7a00"  
+    }
+    despawnEffect: {
+      type: ParticleEffect
+      particles: 6
+      lifetime: 50.0
+      length: 12.0
+      sizeFrom: 3.5
+      sizeTo: 0.8
+      colorFrom: "c2c29d33"
+      colorTo: "9e9e7a00"
+    }
+    status: slow
+    statusDuration: 150.0
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "erac-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "b8a52dff"
+      progress: heat
+      drawRegion: true
+    }
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "E08A2E00"
+      colorTo: "E08A2EFF"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  steel/80
+  lead/120
+  silicon/60
+]
+research: 1a-toxic-fume

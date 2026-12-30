@@ -1,0 +1,13 @@
+type: Drill
+size: 5
+health: 2000
+tier: 7
+drillTime: 80
+hasPower: true
+drawMineItem: false
+requirements: [ "platinum/400", "cobalt-chrome/200", "titanium/120", "silicon/150" ]
+consumes: {
+  power: 10.5
+}
+category: production
+research: cobxromedrill4

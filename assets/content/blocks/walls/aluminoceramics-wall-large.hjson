@@ -1,0 +1,11 @@
+type: Wall
+size: 3
+health: 13500
+armor: 20
+requirements: [
+  aluminoceramics/27
+  titanium/14
+]
+category: defense
+research: aluminoceramics-wall
+insulated: true

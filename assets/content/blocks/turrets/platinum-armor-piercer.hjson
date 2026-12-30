@@ -1,0 +1,52 @@
+type: ItemTurret
+size: 3
+health: 500
+range: 240
+reload: 45
+shootCone: 8
+rotateSpeed: 3.5
+targetAir: true
+targetGround: true
+shootSound: shootSpectre
+outlineColor: "242424"
+outlineRadius: 4
+ammoTypes: {
+  platinum: {
+    type: BasicBulletType
+    speed: 7.5
+    damage: 120
+    lifetime: 35
+    width: 10
+    height: 16
+    knockback: 2.5
+    pierce: true
+    pierceCap: 2
+    armorMultiplier: 2.0
+    frontColor: "e5e4e2"
+    backColor: "c0c0c0"
+    hitEffect: hitBulletBig
+    despawnEffect: hitBulletBig
+  }
+}
+requirements: [
+  platinum/50
+  titanium/30
+  silicon/20
+]
+category: turret
+research: lancer
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "ff8800ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}

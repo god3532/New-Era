@@ -1,0 +1,13 @@
+type: Conveyor
+health: 150
+speed: 0.16
+displayedSpeed: 24.0
+hasPower: true
+outputsPower: true
+consumesPower: true
+consumes: {
+  power: 0.05
+}
+requirements: [ "brass/1", "zinc/1", "copper-graphite-alloy/1" ]
+category: distribution
+research: titanium-conveyor

@@ -1,0 +1,12 @@
+type: Unloader
+size: 1
+health: 500
+speed: 2.0
+requirements: [
+  "niobium/35"
+  "copper-graphite-alloy/45"
+  "upgrade-chip/8"
+  "silicon/50"
+]
+category: distribution
+research: induction-phase-conveyor

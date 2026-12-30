@@ -1,0 +1,6 @@
+type: OverflowGate
+size: 1
+health: 160
+requirements: [ "brass/3", "zinc/2" ]
+category: distribution
+research: brass-sorter

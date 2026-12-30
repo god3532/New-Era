@@ -1,0 +1,9 @@
+type: Drill
+size: 2
+health: 200
+tier: 3
+drillTime: 380
+hasPower: false
+requirements: [ "bronze/30", "copper/20" ]
+category: production
+research: coperdrill1

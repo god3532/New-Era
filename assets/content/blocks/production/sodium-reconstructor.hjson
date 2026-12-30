@@ -1,0 +1,72 @@
+type: GenericCrafter
+size: 3
+health: 1050
+category: crafting
+craftTime: 140.0
+hasLiquids: true
+liquidCapacity: 30.0
+consumes: {
+  power: 8.7
+  items: [
+    sand/4
+    coke/2
+  ]
+}
+outputLiquid: liquid-sodium/0.25
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 50.0
+  length: 20.0
+  sizeFrom: 7.0
+  sizeTo: 0.6
+  spin: 2.0
+  colorFrom: "ffaa44"
+  colorTo: "ff440000"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 70.0
+  length: 12.0
+  sizeFrom: 2.5
+  sizeTo: 5.0
+  colorFrom: "2a2a2a38"
+  colorTo: "1a1a1a00"
+  cone: 8.0
+}
+updateEffectChance: 0.03
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: "-bottom"
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: liquid-sodium
+      suffix: "-liquid"
+    }
+    DrawDefault
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ff6600"
+      glowIntensity: 1.4
+      glowScale: 5.0
+    }
+  ]
+}
+
+requirements: [
+  aluminoceramics/80
+  nichrome/45
+  steel/120
+  silicon/110
+]
+research: coke-oven

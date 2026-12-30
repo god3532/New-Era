@@ -1,0 +1,45 @@
+type: GenericCrafter
+size: 2
+health: 300
+craftTime: 62.0
+hasPower: true
+hasItems: true
+hasLiquids: true
+requirements: [
+  copper/90
+  lead/70
+  silicon/55
+]
+consumes: {
+  power: 1.2
+  items: [
+    {item: "copper", amount: 3}
+    {item: "graphite", amount: 2}
+  ]
+  liquids: [
+    {liquid: "water", amount: 0.3}
+  ]
+}
+outputLiquid: {
+  liquid: copper-lubricant
+  amount: 0.2
+}
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: "-bottom"
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: copper-lubricant
+      suffix: "-liquid"
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+category: crafting
+research: lubricant-mixer

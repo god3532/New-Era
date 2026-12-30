@@ -1,0 +1,29 @@
+type: Reconstructor
+size: 3
+health: 540
+constructTime: 180.0
+hasPower: true
+hasItems: true
+hasLiquids: true
+requirements: [
+  cast-iron/50
+  silicon/60
+  brass/30
+]
+consumes: {
+  power: 3.0
+  items: [
+    chromium/3
+    upgrade-chip/1
+  ]
+  liquids: [
+    {liquid: "copper-lubricant", amount: 0.05}
+  ]
+}
+upgrades: [
+  [dagger, chrome-dagger]
+  [flare, chrome-flare]
+  [nova, chrome-nova]
+]
+category: units
+research: additive-reconstructor

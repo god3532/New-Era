@@ -1,0 +1,12 @@
+type: MassDriver
+size: 3
+health: 850
+range: 420.0
+rotateSpeed: 4.8
+itemCapacity: 80
+requirements: [ "brass/90", "zinc/70", "copper-graphite-alloy/95", "titanium/120" ]
+consumes: {
+  power: 2.5
+}
+category: distribution
+research: induction-phase-conveyor

@@ -1,0 +1,6 @@
+type: Router
+size: 1
+health: 100
+requirements: [ "vanadium/2", "steel/1" ]
+category: distribution
+research: vanadium-conveyor

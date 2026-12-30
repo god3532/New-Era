@@ -1,0 +1,7 @@
+type: OverflowGate
+size: 1
+health: 300
+invert: true
+requirements: [ "platinum/4", "steel/3" ]
+category: distribution
+research: platinum-overflow-gate

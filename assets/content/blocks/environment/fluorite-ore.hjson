@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: fluorite
+variants: 3
+mapColor: 8A2BE2

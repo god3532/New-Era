@@ -1,0 +1,6 @@
+type: Sorter
+size: 1
+health: 110
+requirements: [ "vanadium/2", "steel/1" ]
+category: distribution
+research: vanadium-conveyor

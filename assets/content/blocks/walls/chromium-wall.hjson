@@ -1,0 +1,8 @@
+type: Wall
+size: 1
+health: 500
+requirements: [
+  chromium/8
+]
+category: defense
+research: titanium-wall-large

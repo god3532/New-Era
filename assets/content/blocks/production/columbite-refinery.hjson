@@ -1,0 +1,59 @@
+type: GenericCrafter
+size: 3
+health: 500
+craftTime: 120
+consumes: {
+  power: 5.0
+  items: [
+    columbite/2
+  ]
+  liquids: [
+    sulfuric-acid/0.2
+  ]
+}
+outputItems: [
+  niobium/1
+  tantalum/1
+]
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 50.0
+  length: 20.0
+  sizeFrom: 7.0
+  sizeTo: 0.6
+  spin: 2.0
+  colorFrom: "4fd1c5"
+  colorTo: "234e5200"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 65.0
+  length: 12.0
+  sizeFrom: 2.5
+  sizeTo: 5.0
+  colorFrom: "e6e6a838"
+  colorTo: "ffffff00"
+  cone: 6.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+  ]
+}
+requirements: [
+  steel/120
+  nichrome/60
+  silicon/80
+]
+category: crafting
+research: nichrome-forge

@@ -1,0 +1,82 @@
+type: ItemTurret
+size: 3
+health: 1950
+category: turret
+targetAir: true
+targetGround: true
+range: 190.0
+reload: 2.0
+recoil: 2.0
+shake: 0.8
+shootCone: 15.0
+rotateSpeed: 8.0
+outlineColor: "242424"
+outlineRadius: 1
+shootSound: shootCyclone
+shoot: {
+  type: ShootSpread
+  shots: 2
+  spread: 8.0
+}
+shootEffect: shootSmallColor
+smokeEffect: shootSmallSmoke
+ammoTypes: {
+  copper: {
+    type: BasicBulletType
+    speed: 8.0
+    damage: 12
+    lifetime: 24.0
+    width: 8
+    height: 12
+    ammoMultiplier: 4
+    frontColor: "ffffcc"
+    backColor: "dca175"
+    hitEffect: hitBulletSmall
+    despawnEffect: hitBulletSmall
+  }
+  lead: {
+    type: BasicBulletType
+    speed: 6.5
+    damage: 16
+    lifetime: 30.0
+    width: 8
+    height: 12
+    ammoMultiplier: 3
+    knockback: 1.2
+    frontColor: "e7eaf6"
+    backColor: "ababc9"
+    hitEffect: hitBulletSmall
+    despawnEffect: hitBulletSmall
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff330000"
+      colorTo: "ffbb00ff"
+      progress: heat
+      drawRegion: true
+    }
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "D3883700"
+      colorTo: "D38837FF"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  cast-iron/180
+  steel/120
+  bronze/80
+  silicon/120
+]
+research: salvo 

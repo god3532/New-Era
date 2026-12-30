@@ -1,0 +1,30 @@
+type: com.god353.newera.world.blocks.UpgradableCoreBlock
+size: 7
+health: 13500
+armor: 14
+itemCapacity: 40000
+unitCapModifier: 30
+unitType: valkyrie
+isFirstTier: false
+allowSpawn: true
+requiresCoreZone: false
+turretCounts: [ 0 ]
+turretBullet: {
+  type: BasicBulletType
+}
+
+
+capacityBonuses: [ 0, 500, 1500 ]
+unitCapBonuses: [ 0, 2, 4 ]
+regenPerSecond: [ 0, 15 ]
+turretCounts: [ 0 ]
+
+requirements: [
+  "aluminoceramics/500"
+  "invar/400"
+  "copper-graphite-alloy/350"
+  "titanium/400"
+  "silicon/600"
+]
+category: effect
+research: vanguard-core

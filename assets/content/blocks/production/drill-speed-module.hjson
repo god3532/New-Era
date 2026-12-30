@@ -1,0 +1,34 @@
+type: com.god353.newera.world.blocks.ModuleBlock
+size: 1
+health: 240
+speedBoost: 1.65
+boostDrills: true
+boostCrafters: false
+boostTurrets: false
+boostColor: "76deef"
+hasPower: true
+consumes: {
+  power: 1.5
+}
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawRegion
+      suffix: "-rotator"
+      spinSprite: true
+      rotateSpeed: 4.5
+    }
+  ]
+}
+requirements: [
+  "invar/30"
+  "vanadium/25"
+  "upgrade-chip/3"
+  "silicon/40"
+]
+category: production
+research: laser-drill

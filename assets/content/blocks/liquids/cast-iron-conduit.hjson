@@ -1,0 +1,6 @@
+type: Conduit
+health: 380
+liquidCapacity: 16.0
+requirements: [ "cast-iron/1", "metaglass/1" ]
+category: liquid
+research: conduit

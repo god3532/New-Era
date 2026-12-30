@@ -1,0 +1,12 @@
+type: Drill
+size: 3
+health: 600
+tier: 5
+drillTime: 160
+hasPower: true
+requirements: [ "titanium/80", "vanadium/60", "silicon/50" ]
+consumes: {
+  power: 4.0
+}
+category: production
+research: chromium-drill

@@ -1,0 +1,77 @@
+type: GenericCrafter
+size: 4
+health: 800
+craftTime: 170.0
+hasPower: true
+hasItems: true
+hasLiquids: true
+requirements: [
+  titanium/120
+  silicon/105
+  brass/70
+]
+consumes: {
+  power: 5.5
+  items: [
+    { item: "zinc-stearate", amount: 3 }
+  ]
+  liquids: [
+    { liquid: "uranium-hexafluoride", amount: 0.4 }
+    { liquid: "water", amount: 0.5 }
+  ]
+}
+outputItem: uranium-dioxide/1
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 55.0
+  length: 26.0
+  sizeFrom: 8.5
+  sizeTo: 0.8
+  spin: 2.0
+  colorFrom: "88f048"
+  colorTo: "33881100"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 70.0
+  length: 16.0
+  sizeFrom: 3.5
+  sizeTo: 6.5
+  colorFrom: "d9e8fb38"
+  colorTo: "eeeeee00"
+  cone: 6.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: "-bottom"
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: uranium-hexafluoride
+      suffix: "-liquid"
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ff6a00"
+      alpha: 0.85
+      glowIntensity: 1.1
+      glowScale: 5.0
+    }
+  ]
+}
+category: crafting
+research: uranium-fluorinator

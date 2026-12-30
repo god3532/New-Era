@@ -1,0 +1,488 @@
+type: hjsonpp.expand.blocks.defense.ModeTurret
+size: 11
+health: 30000
+armor: 24.0
+range: 460.0
+shootCone: 12.0
+rotateSpeed: 1.5
+reload: 95.0
+recoil: 3.5
+recoilTime: 40.0
+shake: 8.0
+shootX: 0.0
+shootY: 0.0
+shootWarmupSpeed: 0.04
+chargeSound: chargeCorvus
+heatColor: "ff4411"
+cooldownTime: 45.0
+outlineColor: "242424"
+outlineRadius: 4
+targetAir: true
+targetGround: true
+hasPower: true
+hasLiquids: true
+liquidCapacity: 100.0
+
+consumes: {
+  power: 42.0
+}
+
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.4
+  optional: true
+  booster: true
+}
+coolantMultiplier: 2.0
+
+recoils: 3
+
+shoot: {
+  type: ShootBarrel
+  shots: 3
+  shotDelay: 12.0
+  barrels: [
+    -24.5, 34.5,  3.5,
+     24.5, 34.5, -3.5,
+      0.0, 34.0,  0.0
+  ]
+}
+
+turretModes: [
+  {
+    name: "storm-cascade"
+    path: "new_era"
+    reloadMultiplier: 1.0
+    accuracyMultiplier: 1.2
+    rangeChange: 0.0
+    barColor: "ff3322"
+    modePattern: {
+      type: ShootBarrel
+      shots: 3
+      shotDelay: 12.0
+      barrels: [
+    -24.5, 34.5,  3.5,
+     24.5, 34.5, -3.5,
+      0.0, 34.0,  0.0
+      ]
+    }
+    centerAmmoTypes: {
+      shock-round: {
+        type: LaserBulletType
+        shootSound: shootLaser
+        damage: 580
+        length: 465.0
+        width: 28.0
+        lifetime: 26.0
+        colors: [ "7a080866", "cc1818", "ff4433", "ffffff" ]
+        pierceArmor: true
+        status: melting
+        statusDuration: 360.0
+        hitEffect: hitMeltdown
+      }
+      emp-round: {
+        type: LaserBulletType
+        shootSound: shootLaser
+        damage: 720
+        buildingDamageMultiplier: 1.8
+        length: 475.0
+        width: 32.0
+        lifetime: 28.0
+        colors: [ "7a080866", "cc1818", "ff5522", "ffffff" ]
+        pierceArmor: true
+        status: electrified
+        statusDuration: 300.0
+        hitEffect: hitMeltdown
+      }
+    }
+  }
+  {
+    name: "overcharge-arc"
+    path: "new_era"
+    reloadMultiplier: 0.55
+    accuracyMultiplier: 2.0
+    rangeChange: 100.0
+    ammoUseChange: 1
+    barColor: "ff1a1a"
+    modeSound: shootScathe
+    modePattern: {
+      type: ShootBarrel
+      shots: 1
+      firstShotDelay: 75.0
+      barrels: [
+        0.0, 34.0, 0
+      ]
+    }
+    modeAmmoTypes: {
+      shock-round: {
+        type: LaserBulletType
+        shootSound: shootScathe
+        damage: 1650
+        length: 565.0
+        width: 48.0
+        lifetime: 34.0
+        colors: [ "6b0f0f66", "c42323", "ff5544", "ffffff" ]
+        pierceArmor: true
+        status: melting
+        statusDuration: 540.0
+        chargeEffect: {
+          type: MultiEffect
+          effects: [
+            {
+              type: WaveEffect
+              lifetime: 75
+              sizeFrom: 65
+              sizeTo: 0
+              strokeFrom: 0
+              strokeTo: 6.0
+              colorFrom: "ff222200"
+              colorTo: "ff4433"
+            }
+            {
+              type: ParticleEffect
+              particles: 24
+              lifetime: 75
+              length: -60
+              baseLength: 60
+              sizeFrom: 0.5
+              sizeTo: 5.0
+              colorFrom: "ff222200"
+              colorTo: "ffffff"
+            }
+          ]
+        }
+        hitEffect: {
+          type: MultiEffect
+          effects: [
+            hitMeltdown
+            {
+              type: WaveEffect
+              lifetime: 25
+              sizeFrom: 6
+              sizeTo: 65
+              strokeFrom: 5.0
+              strokeTo: 0
+              colorFrom: "ff4444"
+              colorTo: "88000000"
+            }
+          ]
+        }
+      }
+      emp-round: {
+        type: LaserBulletType
+        shootSound: shootScathe
+        damage: 2050
+        buildingDamageMultiplier: 2.4
+        length: 575.0
+        width: 54.0
+        lifetime: 36.0
+        colors: [ "6b0f0f66", "c42323", "ff4422", "ffffff" ]
+        pierceArmor: true
+        status: melting
+        statusDuration: 660.0
+        chargeEffect: {
+          type: MultiEffect
+          effects: [
+            {
+              type: WaveEffect
+              lifetime: 75
+              sizeFrom: 65
+              sizeTo: 0
+              strokeFrom: 0
+              strokeTo: 6.0
+              colorFrom: "ff222200"
+              colorTo: "ff3322"
+            }
+            {
+              type: ParticleEffect
+              particles: 24
+              lifetime: 75
+              length: -60
+              baseLength: 60
+              sizeFrom: 0.5
+              sizeTo: 5.0
+              colorFrom: "ff222200"
+              colorTo: "ffffff"
+            }
+          ]
+        }
+        hitEffect: {
+          type: MultiEffect
+          effects: [
+            hitMeltdown
+            {
+              type: WaveEffect
+              lifetime: 28
+              sizeFrom: 8
+              sizeTo: 75
+              strokeFrom: 5.5
+              strokeTo: 0
+              colorFrom: "ff3322"
+              colorTo: "88000000"
+            }
+          ]
+        }
+      }
+    }
+  }
+  {
+    name: "twin-salvo"
+    path: "new_era"
+    reloadMultiplier: 1.55
+    accuracyMultiplier: 1.4
+    rangeChange: 40.0
+    barColor: "76deef"
+    modeSound: shootBeamPlasmaSmall
+    modePattern: {
+      type: ShootBarrel
+      shots: 2
+      shotDelay: 10.0
+      barrels: [
+    -24.5, 34.5,  3.5,
+     24.5, 34.5, -3.5
+      ]
+    }
+    modeAmmoTypes: {
+      shock-round: {
+        type: BasicBulletType
+        shootSound: shootBeamPlasmaSmall
+        speed: 11.5
+        damage: 340
+        splashDamage: 160
+        splashDamageRadius: 44.0
+        lifetime: 44.0
+        width: 14
+        height: 24
+		homingPower: 0.04
+        homingRange: 120.0
+        lightning: 5
+        lightningDamage: 45
+        lightningLength: 16
+        lightningColor: "a2ffd0"
+        frontColor: "ffffff"
+        backColor: "a2ffd0"
+        trailColor: "76deef"
+        trailWidth: 4.0
+        trailLength: 16
+        status: unmoving
+        statusDuration: 75.0
+        hitEffect: hitEmpSpark
+        despawnEffect: hitEmpSpark
+      }
+      emp-round: {
+        type: BasicBulletType
+        shootSound: shootBeamPlasmaSmall
+        speed: 11.0
+        damage: 460
+        buildingDamageMultiplier: 2.5
+        splashDamage: 210
+        splashDamageRadius: 52.0
+        lifetime: 46.0
+        width: 15
+        height: 26
+		homingPower: 0.04
+        homingRange: 120.0
+        pierce: true
+        pierceCap: 3
+        frontColor: "ffffff"
+        backColor: "4488ff"
+        trailColor: "4488ff"
+        trailWidth: 4.5
+        trailLength: 18
+        status: electrified
+        statusDuration: 260.0
+        hitEffect: hitLaserColor
+        despawnEffect: hitLaserColor
+      }
+    }
+  }
+]
+
+ammoTypes: {
+  shock-round: {
+    type: BasicBulletType
+    shootSound: shootBeamPlasmaSmall
+    speed: 10.5
+    damage: 260
+    splashDamage: 120
+    splashDamageRadius: 38.0
+    lifetime: 44.0
+    width: 12
+    height: 22
+	homingPower: 0.04
+    homingRange: 120.0
+    lightning: 4
+    lightningDamage: 35
+    lightningLength: 14
+    lightningColor: "a2ffd0"
+    frontColor: "ffffff"
+    backColor: "a2ffd0"
+    trailColor: "76deef"
+    trailWidth: 3.5
+    trailLength: 14
+    status: unmoving
+    statusDuration: 60.0
+    hitEffect: hitEmpSpark
+    despawnEffect: hitEmpSpark
+  }
+  emp-round: {
+    type: BasicBulletType
+    shootSound: shootBeamPlasmaSmall
+    speed: 10.0
+    damage: 350
+    buildingDamageMultiplier: 2.5
+    splashDamage: 160
+    splashDamageRadius: 45.0
+    lifetime: 46.0
+    width: 14
+    height: 24
+	homingPower: 0.04
+    homingRange: 120.0
+    pierce: true
+    pierceCap: 2
+    frontColor: "ffffff"
+    backColor: "4488ff"
+    trailColor: "4488ff"
+    trailWidth: 4.0
+    trailLength: 16
+    status: electrified
+    statusDuration: 220.0
+    hitEffect: hitLaserColor
+    despawnEffect: hitLaserColor
+  }
+}
+
+drawer: {
+  type: DrawTurret
+  basePrefix: "erat-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ff4422cc"
+      progress: warmup
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-barrel-left"
+      progress: recoil
+      recoilIndex: 1
+      moveY: -8.0
+      under: false
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-heat-left"
+      blending: additive
+      color: "ff440000"
+      colorTo: "ff5511ff"
+      progress: recoil
+      recoilIndex: 1
+      moveY: -8.0
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-barrel-right"
+      progress: recoil
+      recoilIndex: 2
+      moveY: -8.0
+      under: false
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-heat-right"
+      blending: additive
+      color: "ff440000"
+      colorTo: "ff5511ff"
+      progress: recoil
+      recoilIndex: 2
+      moveY: -8.0
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-heat-center"
+      blending: additive
+      color: "ff330000"
+      colorTo: "ff4411ff"
+      progress: recoil
+      recoilIndex: 0
+      moveY: 0.0
+      drawRegion: true
+    }
+       {
+      type: RegionPart
+      suffix: "-charge1"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ff4422ff"
+      progress: {
+        type: charge
+        op: compress
+        start: 0.0
+        end: 0.25
+      }
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-charge2"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ff5522ff"
+      progress: {
+        type: charge
+        op: compress
+        start: 0.25
+        end: 0.50
+      }
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-charge3"
+      blending: additive
+      color: "ff330000"
+      colorTo: "ff7733ff"
+      progress: {
+        type: charge
+        op: compress
+        start: 0.50
+        end: 0.75
+      }
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-charge4"
+      blending: additive
+      color: "ff552200"
+      colorTo: "ffffffff"
+      progress: {
+        type: charge
+        op: compress
+        start: 0.75
+        end: 1.0
+      }
+      drawRegion: true
+    }
+  ]
+}
+
+category: turret
+research: 1y-discharge-cannon
+requirements: [
+  "cobalt-chrome/850"
+"aluminoceramics/700"
+"niobium/450"
+"tantalum/380"
+"upgrade-chip/80"
+"silicon/950"
+]

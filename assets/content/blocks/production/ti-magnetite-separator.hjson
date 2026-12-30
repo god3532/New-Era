@@ -1,0 +1,67 @@
+type: GenericCrafter
+size: 3
+health: 450
+craftTime: 80.0
+consumes: {
+  power: 3.0
+  items: [
+    ti-magnetite/2
+  ]
+  liquids: [
+    water/0.2
+  ]
+}
+outputItems: [
+  scrap/1
+  titanium/1
+  vanadium/1
+]
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 50.0
+  length: 20.0
+  sizeFrom: 7.5
+  sizeTo: 0.6
+  spin: 2.0
+  colorFrom: "e07a5f"
+  colorTo: "9e2a2b00"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 65.0
+  length: 12.0
+  sizeFrom: 2.5
+  sizeTo: 5.0
+  colorFrom: "d9e8fb38"
+  colorTo: "ffffff00"
+  cone: 6.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-top"
+      color: "e05533"
+      glowIntensity: 1.0
+      glowScale: 5.0
+    }
+  ]
+}
+requirements: [
+  steel/80
+  brass/40
+  silicon/30
+]
+category: crafting
+research: blast-furnace

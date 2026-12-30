@@ -1,0 +1,11 @@
+type: BufferedItemBridge
+size: 1
+health: 150
+range: 5
+transportTime: 1.5
+arrowPeriod: 0.8
+arrowTimeScl: 2.2
+bufferCapacity: 12
+requirements: [ "vanadium/4", "steel/2", "silicon/2" ]
+category: distribution
+research: vanadium-junction

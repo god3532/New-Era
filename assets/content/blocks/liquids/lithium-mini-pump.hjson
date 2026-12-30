@@ -1,0 +1,11 @@
+type: Pump
+size: 1
+health: 80
+pumpAmount: 0.15
+hasPower: true
+consumes: {
+  power: 0.5
+}
+requirements: [ "lithium/10", "copper-graphite-alloy/5", "silicon/8" ]
+category: liquid
+research: mechanical-pump

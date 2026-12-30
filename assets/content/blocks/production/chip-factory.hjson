@@ -1,0 +1,77 @@
+type: hjsonpp.expand.blocks.crafting.MultiRecipeCrafter
+size: 2
+health: 280
+hasPower: true
+hasItems: true
+itemCapacity: 20
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 45.0
+  length: 13.0
+  sizeFrom: 5.5
+  sizeTo: 0.5
+  spin: 2.0
+  colorFrom: "ffffff"
+  colorTo: "dddddd00"
+  interp: pow2Out
+}
+
+recipes: [
+  {
+    input: [
+      "brass/2"
+      "silicon/2"
+      "lead/1"
+    ]
+    output: [
+      "upgrade-chip/1"
+    ]
+    recipeTime: 70.0
+    powerUse: 1.5
+  }
+  {
+    input: [
+      "upgrade-chip/1"
+      "steel/10"
+      "high_quartz/5"
+    ]
+    output: [
+      "tactical-chip/1"
+    ]
+    recipeTime: 110.0
+    powerUse: 2.2
+  }
+  {
+    input: [
+      "tactical-chip/1"
+      "niobium/5"
+      "tantalum/5"
+      "laser-crystal/15"
+    ]
+    output: [
+      "combat-processor/1"
+    ]
+    recipeTime: 150.0
+    powerUse: 3.8
+  }
+]
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+  ]
+}
+
+requirements: [
+  "copper/80"
+  "lead/60"
+  "silicon/180"
+]
+category: crafting
+research: brass-smelter

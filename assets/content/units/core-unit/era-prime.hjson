@@ -1,0 +1,48 @@
+type: flying
+health: 850
+armor: 9
+speed: 3.6
+accel: 0.06
+drag: 0.04
+hitSize: 18
+flying: true
+buildSpeed: 1.5
+mineSpeed: 9.5
+mineTier: 4
+itemCapacity: 90
+outlineColor: "242424"
+outlineRadius: 2
+engineOffset: 7
+engineSize: 5
+abilities: [
+  {
+    type: RepairFieldAbility
+    amount: 15
+    reload: 180
+    range: 60
+  }
+]
+weapons: [
+  {
+    name: "core-unit-weapon2"
+    x: 6.2
+    y: -0.5
+    shootY: 5.0
+    top: true
+    mirror: true
+    reload: 12
+    recoil: 1.5
+    shootSound: "shootLaser"
+    bullet: {
+      type: LaserBoltBulletType
+      speed: 7.0
+      damage: 34
+      lifetime: 28
+      healPercent: 2
+      collidesTeam: true
+      frontColor: "ffffff"
+      backColor: "ffd37f"
+    }
+  }
+]
+

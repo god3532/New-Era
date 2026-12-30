@@ -1,0 +1,79 @@
+type: GenericCrafter
+size: 2
+health: 350
+craftTime: 50.0
+hasPower: true
+hasItems: true
+updateEffect: fireSmoke
+updateEffectChance: 0.03
+craftEffect: {
+  type: MultiEffect
+  effects: [
+    smeltsmoke
+    {
+      type: ParticleEffect
+      particles: 6
+      lifetime: 20
+      length: 15
+      sizeFrom: 2.0
+      sizeTo: 0.2
+      colorFrom: "ffaa33"
+      colorTo: "ff550000"
+    }
+  ]
+}
+requirements: [
+  { item: copper, amount: 150 }
+  { item: lead, amount: 70 }
+  { item: silicon, amount: 50 }
+]
+consumes: {
+  power: 1.4
+  items: [
+    { item: sphalerite, amount: 3 }
+    { item: coal, amount: 1 }
+  ]
+}
+outputItem: {
+  item: zinc
+  amount: 1
+}
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ff6a00"
+      glowIntensity: 0.9
+      glowScale: 6.0
+    }
+    {
+      type: DrawParticles
+      color: "383838"
+      alpha: 0.45
+      particles: 8
+      particleLife: 75.0
+      particleSize: 4.0
+      particleRad: 16.0
+      fadeMargin: 0.4
+	  reverse: true
+    }
+    {
+      type: DrawParticles
+      color: "ff9922"
+      alpha: 0.85
+      particles: 6
+      particleLife: 35.0
+      particleSize: 2.0
+      particleRad: 12.0
+      fadeMargin: 0.3
+	  reverse: true
+    }
+  ]
+}
+category: crafting
+research: sphalerite-synthesizer

@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: sulfide-item-ore
+variants: 3
+mapColor: 4a5759

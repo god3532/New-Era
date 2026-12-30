@@ -1,0 +1,6 @@
+type: Router
+size: 1
+health: 240
+requirements: [ "brass/3", "zinc/2" ]
+category: distribution
+research: induction-conveyor

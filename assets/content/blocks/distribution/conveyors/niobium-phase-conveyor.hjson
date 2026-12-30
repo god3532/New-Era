@@ -1,0 +1,8 @@
+type: StackConveyor
+size: 1
+health: 250
+speed: 0.08   
+itemCapacity: 30
+requirements: [ "niobium/4", "silicon/3", "phase-fabric/2" ]
+category: distribution
+research: plastanium-conveyor

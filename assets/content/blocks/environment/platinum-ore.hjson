@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: platinum
+variants: 3
+mapColor: c0c0c0

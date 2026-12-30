@@ -1,0 +1,92 @@
+type: hjsonpp.expand.blocks.defense.OverheatTurret
+size: 2
+health: 1400
+category: turret
+shootY: 10.0
+outlineColor: "242424"
+outlineRadius: 2
+reload: 7.0
+range: 240.0
+rotateSpeed: 4.0
+targetAir: true
+targetGround: true
+shootCone: 10.0
+
+startTemperature: 20.0
+overheatTemperature: 250.0
+cooldownThreshold: 80.0
+temperaturePerShot: 6.5
+cooldownSpeed: 0.20
+overheatCooldownSpeed: 0.85
+cooldown: true
+melting: false
+coolantCooldownEfficiency: 3.0
+coolantEfficiencyDepends: false
+
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+shootSound: shootBeamPlasmaSmall
+
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.05
+  optional: true
+  booster: true
+}
+coolantMultiplier: 1.5
+
+ammoTypes: {
+  nichrome: {
+    type: BasicBulletType
+    speed: 7.5
+    damage: 36
+    width: 8
+    height: 8
+    shrinkX: 0
+    shrinkY: 0
+    lifetime: 32.0
+    frontColor: "ffffff"
+    backColor: "ff5500"
+    mixColorFrom: "ffaa00"
+    trailColor: "ff5500"
+    trailWidth: 2
+    trailLength: 6
+    hitEffect: hitBulletColor
+    despawnEffect: hitBulletColor
+    status: burning
+    statusDuration: 60.0
+  }
+}
+
+consumes: {
+  power: 3.5
+}
+
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      
+      color: "ff450000" 
+      colorTo: "ffcc00ff" 
+      progress: heat
+      
+      drawRegion: true
+    }
+  ]
+}
+
+requirements: [
+  nichrome/45
+  aluminoceramics/60
+  steel/80
+  silicon/110
+]
+research: hail

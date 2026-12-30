@@ -1,0 +1,164 @@
+type: hjsonpp.expand.blocks.defense.ModeTurret
+size: 4
+health: 3600
+range: 260.0
+shootCone: 15.0
+rotateSpeed: 3.2
+reload: 50.0
+shootY: 0.0
+outlineColor: "242424"
+outlineRadius: 3
+targetAir: true
+targetGround: true
+hasPower: true
+consumes: {
+  power: 6.5
+}
+
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+
+turretModes: [
+  {
+    name: "beam"
+    path: "new_era"
+	shootX: 0.0
+    shootY: 10.5
+    reloadMultiplier: 1.0
+    accuracyMultiplier: 2.0
+    rangeChange: 20.0
+    barColor: "ff3b3bff"
+    modeSound: shootLancer
+    modePattern: {
+      type: ShootPattern
+      shots: 1
+    }
+  }
+  {
+    name: "salvo"
+    path: "new_era"
+	shootX: 6.5
+    shootY: 12.0
+    reloadMultiplier: 1.4
+    accuracyMultiplier: 0.7
+    rangeChange: -30.0
+    ammoUseChange: 1
+    barColor: "ff9933ff"
+    modeSound: shootMissile
+    modePattern: {
+      type: ShootSpread
+      shots: 4
+      spread: 6.0
+      shotDelay: 4.0
+    }
+    modeAmmoTypes: {
+      laser-crystal: {
+        type: MissileBulletType
+        speed: 5.5
+        damage: 85
+        splashDamage: 55
+        splashDamageRadius: 28.0
+        lifetime: 46.0
+        width: 7
+        height: 10
+        homingPower: 0.08
+        frontColor: "ffffff"
+        backColor: "ff3b3b"
+        trailColor: "ff5522"
+        trailWidth: 2.5
+        trailLength: 10
+        status: melting
+        statusDuration: 180.0
+        hitEffect: blastExplosion
+      }
+      high_quartz: {
+        type: MissileBulletType
+        speed: 5.0
+        damage: 55
+        splashDamage: 35
+        splashDamageRadius: 22.0
+        lifetime: 46.0
+        width: 7
+        height: 10
+        homingPower: 0.06
+        frontColor: "ffffff"
+        backColor: "e05555"
+        trailColor: "cc4444"
+        trailWidth: 2.0
+        trailLength: 8
+        status: burning
+        statusDuration: 120.0
+        hitEffect: hitBulletColor
+      }
+    }
+  }
+]
+
+ammoTypes: {
+  laser-crystal: {
+    type: LaserBulletType
+    damage: 340
+    length: 285.0
+    width: 24.0
+    lifetime: 22.0
+    colors: [ "8a1c1c66", "d93838", "ff8888", "ffffff" ]
+    hitEffect: hitMeltdown
+    status: melting
+    statusDuration: 240.0
+    pierceArmor: true
+  }
+  high_quartz: {
+    type: LaserBulletType
+    damage: 210
+    length: 265.0
+    width: 16.0
+    lifetime: 18.0
+    colors: [ "7a222266", "b83333", "ff6666", "ffffff" ]
+    hitEffect: hitLancer
+    status: burning
+    statusDuration: 150.0
+  }
+}
+
+recoils: 2
+shootWarmupSpeed: 0.08
+
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "36D82100"
+      colorTo: "36D821FF"
+      progress: heat
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-heat2"
+      blending: additive
+      color: "ff222200"
+      colorTo: "ff5555ff"
+      recoilIndex: 0
+      progress: recoil
+      moveY: 0
+      drawRegion: true
+    }
+  ]
+}
+
+
+category: turret
+research: 1w-crystal-laser
+requirements: [
+  "cobalt-chrome/90"
+  "aluminoceramics/80"
+  "tantalum/40"
+  "laser-crystal/35"
+  "silicon/140"
+]

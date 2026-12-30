@@ -1,0 +1,13 @@
+type: BufferedItemBridge
+size: 1
+health: 400
+range: 14
+transportTime: 1.0
+arrowPeriod: 0.7
+arrowTimeScl: 2.5
+bufferCapacity: 20
+hasPower: true
+consumes: { power: 0.8 }
+requirements: [ "platinum/10", "steel/6", "graphite/4" ]
+category: distribution
+research: platinum-bridge-conveyor

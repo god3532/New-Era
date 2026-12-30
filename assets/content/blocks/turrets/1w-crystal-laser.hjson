@@ -1,0 +1,69 @@
+type: ItemTurret
+size: 2
+health: 1400
+range: 120
+shootY: 3
+hasPower: true
+consumes: {
+  power: 8.0
+}
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+reload: 30
+recoil: 3
+shake: 1
+outlineColor: "242424"
+outlineRadius: 3
+shootSound: shootLaser
+ammoTypes: {
+  laser-crystal: {
+    type: LaserBulletType
+    damage: 170
+    length: 85
+    width: 8
+    
+    shootEffect: none
+    smokeEffect: none
+    despawnEffect: none
+    hitEffect: hitMeltdown
+    
+    colors: [
+      "ff222244"
+      "ff4400aa"
+      "ffffff"
+    ]
+  }
+}
+requirements: [
+  steel/140
+  laser-crystal/30
+  silicon/120
+]
+category: turret
+research: 1y-discharge-cannon
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "872222ff"
+      colorTo: "ff0000"
+      progress: heat
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff000000"
+      colorTo: "ff2200ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}

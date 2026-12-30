@@ -1,0 +1,7 @@
+type: SolarGenerator
+size: 3
+health: 400
+powerProduction: 0.8
+requirements: [ "aluminoceramics/30", "silicon/25", "titanium/20" ]
+category: power
+research: aluminum-panel

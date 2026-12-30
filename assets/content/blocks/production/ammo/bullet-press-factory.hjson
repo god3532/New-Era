@@ -1,0 +1,90 @@
+type: hjsonpp.expand.blocks.crafting.MultiRecipeCrafter
+size: 3
+health: 980
+hasPower: true
+hasItems: true
+category: crafting
+research: zinc-smelter
+requirements: [
+  "copper/160"
+  "lead/140"
+  "steel/60"
+  "cast-iron/50"
+  "silicon/45"
+]
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 50.0
+  length: 20.0
+  sizeFrom: 7.0
+  sizeTo: 0.6
+  spin: 2.0
+  colorFrom: "ff9100"
+  colorTo: "cc440000"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 65.0
+  length: 12.0
+  sizeFrom: 2.5
+  sizeTo: 5.0
+  colorFrom: "d9c5b838"
+  colorTo: "ffffff00"
+  cone: 6.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    { type: DrawDefault }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ff6a00"
+      glowIntensity: 1.15
+      glowScale: 5.0
+    }
+  ]
+}
+
+recipes: [
+  {
+    input: [
+      "zinc/1"
+      "copper/3"
+    ]
+    output: [
+      "zinc-copper-bullet/1"
+    ]
+    recipeTime: 50.0
+    powerUse: 1.6
+  }
+  {
+    input: [
+      "cobalt/1"
+      "zinc/1"
+    ]
+    output: [
+      "cobalt-zinc-bullet/1"
+    ]
+    recipeTime: 50.0
+    powerUse: 2.5
+  }
+  {
+    input: [
+      "chromium/2"
+      "titanium/1"
+    ]
+    output: [
+      "titanium-chromium-bullet/1"
+    ]
+    recipeTime: 55.0
+    powerUse: 2.0
+  }
+]

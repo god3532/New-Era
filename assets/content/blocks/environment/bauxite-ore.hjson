@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: bauxite
+variants: 3
+mapColor: b07d62

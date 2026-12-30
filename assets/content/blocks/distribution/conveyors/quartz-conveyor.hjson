@@ -1,0 +1,7 @@
+type: Conveyor
+health: 50
+speed: 0.12
+displayedSpeed: 16.0
+requirements: [ "high_quartz/2", "silicon/1", "lead/1" ]
+category: distribution
+research: titanium-conveyor

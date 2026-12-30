@@ -1,0 +1,7 @@
+type: OverflowGate
+size: 1
+health: 120
+invert: true
+requirements: [ "vanadium/3", "steel/2" ]
+category: distribution
+research: vanadium-overflow-gate

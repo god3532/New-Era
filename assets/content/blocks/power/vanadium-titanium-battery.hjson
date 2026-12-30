@@ -1,0 +1,9 @@
+type: Battery
+size: 3
+health: 600
+category: power
+requirements: [ "vanadium/40", "titanium/30", "lithium/20", "silicon/25" ]
+consumes: {
+  powerBuffered: 50000
+}
+research: cobalt-battery

@@ -1,0 +1,59 @@
+type: "legs"
+health: 38423
+armor: 80
+speed: 1.6
+hitSize: 30
+targetAir: false
+targetGround: true
+isEnemy: true
+playerControllable: true
+rotateSpeed: 2.9
+accel: 0.03
+drag: 0.08
+outlineColor: "242424"
+outlineRadius: 3
+immunities: [
+    "corroded"
+]
+legCount: 12
+legMoveSpace: 0.8
+legPairOffset: 3
+legLength: 80
+legExtension: -20
+legBaseOffset: 8
+stepShake: 1.2
+legLengthScl: 0.93
+rippleScale: 3
+legSpeed: 0.18
+legStraightness: 0.2
+weapons: [
+  {
+    name: "acid-spray"
+    x: -14
+    y: -10
+	shootY: 20
+    top: true
+    mirror: true
+    reload: 11
+    shootSound: "shootToxopidShotgun"
+    bullet: {
+      type: BasicBulletType
+      speed: 6.0
+      damage: 290
+      lifetime: 45
+      width: 12
+      height: 16
+      hitEffect: corrosionVapor
+      despawnEffect: corrosionVapor
+      status: corroded
+      statusDuration: 500
+      splashDamage: 120
+      splashDamageRadius: 40
+      trailColor: "8bb82d"
+      trailWidth: 3
+      trailLength: 10
+      frontColor: "8bb82d"
+      backColor: "5a7a2a"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  sector: 16
+  planet: "serpulo-fragment"
+  difficulty: 5
+  captureWave: 31
+  research: {
+    parent: "abandoned-factories"
+    objectives: [
+      {
+        type: "SectorComplete"
+        preset: "abandoned-factories"
+      }
+    ]
+  }
+}

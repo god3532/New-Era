@@ -1,0 +1,7 @@
+type: LiquidJunction
+size: 1
+health: 45
+liquidCapacity: 30
+requirements: [ "high_quartz/2", "metaglass/1" ]
+category: liquid
+research: quartz-liquid-router

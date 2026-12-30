@@ -1,0 +1,32 @@
+type: GenericCrafter
+size: 2
+health: 280
+category: crafting
+craftTime: 160.0
+consumes: {
+  power: 7.0
+  items: [
+    alumina/1
+    copper-graphite-alloy/1
+  ]
+}
+outputItem: laser-crystal/1
+drawer: {
+  type: DrawMulti
+  drawers: [
+    DrawDefault
+    {
+      type: DrawGlowRegion
+      suffix: "" 
+      color: "ff1a4d"
+      glowIntensity: 1.2
+      glowScale: 5.0
+    }
+  ]
+}
+craftEffect: lightningCharge
+requirements: [
+  nichrome/55
+  brass/62
+]
+research: pyratite-mixer

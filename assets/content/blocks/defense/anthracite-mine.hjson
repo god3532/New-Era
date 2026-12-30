@@ -1,0 +1,14 @@
+type: ShockMine 
+size: 1
+health: 20
+hasShadow: false
+destructible: true
+update: true
+rebuildable: true
+requirements: [ "pyratite/5", "anthracite/3" ]
+damage: 40  
+tileDamage: 80.0
+tendrils: 10
+length: 10
+category: defense
+research: pyratite-mixer

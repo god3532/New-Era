@@ -1,0 +1,108 @@
+type: ItemTurret
+size: 1
+health: 400
+range: 140.0
+shootCone: 30.0
+rotateSpeed: 10.0
+shootSound: shootFlame
+reload: 8.0
+shootY:5
+outlineColor: "242424"
+outlineRadius: 2
+targetAir: false
+targetGround: true
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.02
+}
+coolantMultiplier: 20.0
+shoot: {
+  type: ShootSpread
+  shots: 2
+  spread: 4.0
+}
+ammoTypes: {
+  coal: {
+    type: BasicBulletType
+    speed: 5.0
+    damage: 8
+    lifetime: 25.0
+    ammoMultiplier: 3
+    shootEffect: fireHit
+    hitEffect: hitFlameSmall
+    despawnEffect: hitFlameSmall
+    trailEffect: fireHit
+    trailChance: 0.4
+    frontColor: ff9100   
+    backColor: ff9100
+    lightColor: ff5500
+    status: burning
+    statusDuration: 80.0
+    pierce: true
+  }
+  coke: {
+    type: BasicBulletType
+    speed: 4.5
+    damage: 18
+    lifetime: 20.0
+    ammoMultiplier: 2
+    shootEffect: fireHit
+    hitEffect: hitFlameSmall
+    despawnEffect: hitFlameSmall
+    trailEffect: fireHit
+    trailChance: 0.4
+    frontColor: ff5500
+    backColor: ff5500
+    lightColor: ff1100
+    status: burning
+    statusDuration: 160.0
+    pierce: true
+    hitSize: 6.0
+    rangeChange: -50
+  }
+  anthracite: {
+    type: BasicBulletType
+    speed: 4.0
+    damage: 35
+    lifetime: 22.0
+    ammoMultiplier: 1
+    shootEffect: fireHit
+    hitEffect: hitFlameSmall
+    despawnEffect: hitFlameSmall
+    trailEffect: fireHit
+    trailChance: 0.5
+    frontColor: ffffff
+    backColor: ffffff
+    lightColor: ffaa00
+    status: burning
+    statusDuration: 200.0
+    pierce: true
+    hitSize: 10.0
+    splashDamage: 15
+    splashDamageRadius: 16.0
+    rangeChange: -52
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "ff8800ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  copper/40
+  lead/30
+  graphite/20
+]
+category: turret
+research: "duo"

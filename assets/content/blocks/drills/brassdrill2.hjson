@@ -1,0 +1,25 @@
+type: com.god353.newera.world.blocks.LiquidSmokeDrill
+size: 2
+health: 250
+tier: 3
+drillTime: 280
+hasPower: true
+hasLiquids: true
+liquidCapacity: 20
+boosterLiquidAmount: 0.05
+liquidBoosts: {
+  water: 1.5
+  graphite-lubricant: 2.0
+  copper-lubricant: 2.5
+}
+liquidAmounts: {
+  water: 0.08
+  graphite-lubricant: 0.04
+  copper-lubricant: 0.025
+}
+consumes: {
+  power: 2.0
+}
+requirements: [ "brass/35", "zinc/15" ]
+category: production
+research: bronzedrill2

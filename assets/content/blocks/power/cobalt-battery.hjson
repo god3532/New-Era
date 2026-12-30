@@ -1,0 +1,9 @@
+type: Battery
+size: 2
+health: 400
+category: power
+requirements: [ "cobalt/25", "lead/30", "silicon/20" ]
+consumes: {
+  powerBuffered: 15000
+}
+research: battery

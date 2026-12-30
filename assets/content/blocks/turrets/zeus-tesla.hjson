@@ -1,0 +1,79 @@
+type: ItemTurret
+size: 3
+health: 2100
+category: turret
+targetAir: true
+targetGround: true
+range: 240.0
+reload: 40.0
+recoil: 2.0
+shake: 1.5
+rotateSpeed: 4.5
+outlineColor: "242424"
+outlineRadius: 3
+shootSound: shootArc
+hasPower: true
+consumes: {
+  power: 3.0
+}
+shoot: {
+  type: ShootPattern
+  shots: 4
+  shotDelay: 5.0
+}
+shootEffect: lightningCharge
+ammoTypes: {
+  shock-round: {
+    type: BasicBulletType
+    speed: 7.5
+    damage: 20
+    lifetime: 32.0
+    width: 8
+    height: 12
+    lightning: 4
+    lightningDamage: 15
+    lightningLength: 10
+    frontColor: "ffffff"
+    backColor: "a2ffd0"
+    hitEffect: hitEmpSpark
+    despawnEffect: hitEmpSpark
+    status: unmoving
+    statusDuration: 40.0
+  }
+  emp-round: {
+    type: BasicBulletType
+    speed: 7.0
+    damage: 45
+    buildingDamageMultiplier: 2.5
+    lifetime: 35.0
+    width: 9
+    height: 13
+    frontColor: "ffffff"
+    backColor: "4488ff"
+    hitEffect: hitLaserColor
+    despawnEffect: hitLaserColor
+    status: electrified
+    statusDuration: 180.0
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "00331100"
+      colorTo: "a2ffd0ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  steel/140
+  bronze/100
+  silicon/110
+]
+research: suppressor-harpoon

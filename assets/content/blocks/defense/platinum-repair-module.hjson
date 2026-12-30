@@ -1,0 +1,22 @@
+type: MendProjector
+size: 2
+health: 300
+range: 100
+reload: 250
+healPercent: 12
+phaseBoost: 8
+phaseRangeBoost: 30
+hasPower: true
+consumes: {
+  power: 2.5
+  items: {
+    items: [
+      phase-fabric/1
+    ]
+    boost: true
+    optional: true
+  }
+}
+requirements: [ "platinum/30", "aluminoceramics/20", "silicon/25" ]
+category: effect
+research: quartz-repair-emitter

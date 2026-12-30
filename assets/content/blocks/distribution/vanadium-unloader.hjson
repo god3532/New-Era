@@ -1,0 +1,11 @@
+type: Unloader
+size: 1
+health: 350
+speed: 3.0
+requirements: [
+  "vanadium/30"
+  "steel/25"
+  "silicon/30"
+]
+category: distribution
+research: vanadium-router

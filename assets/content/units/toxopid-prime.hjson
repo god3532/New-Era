@@ -1,0 +1,70 @@
+type: "legs"
+health: 20000
+armor: 15
+speed: 0.5
+hitSize: 28
+isEnemy: true
+playerControllable: true
+rotateSpeed: 1.2
+outlineColor: "242424"
+outlineRadius: 4
+legCount: 6
+legMoveSpace: 0.8
+legPairOffset: 3
+legLength: 75
+legExtension: -20
+legBaseOffset: 8
+stepShake: 1
+legLengthScl: 0.93
+rippleScale: 3
+legSpeed: 0.19
+weapons: [
+  {
+    name: "ancient-cannon"
+    top: true
+    x: 0
+    y: -19
+	shootY: 18
+	mirror: false
+    reload: 90
+    shootSound: "shootArtillerySapBig"
+    bullet: {
+      type: ArtilleryBulletType
+      speed: 2.8
+      damage: 180
+      lifetime: 80
+      width: 16
+      height: 20
+      splashDamage: 200
+      splashDamageRadius: 80
+      status: corroded
+      statusDuration: 300
+      frontColor: "8bb82d"
+      backColor: "3a5a1a"
+    }
+  }
+  {
+    name: "rusty-cannon"
+    top: true
+    x: -12
+    y: -5
+	shootY: 8
+    mirror: true
+    reload: 5
+    shootSound: "shootRipple"
+    bullet: {
+      type: BasicBulletType
+      speed: 5
+      damage: 10
+      lifetime: 50
+      width: 12
+      height: 12
+      splashDamage: 30
+      splashDamageRadius: 40
+      status: slow
+      statusDuration: 200
+      frontColor: "c2c29d"
+      backColor: "8a8a6a"
+    }
+  }
+]

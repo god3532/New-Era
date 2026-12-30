@@ -1,0 +1,85 @@
+type: ItemTurret
+size: 1
+health: 300
+category: turret
+targetAir: true
+targetGround: true
+range: 120
+reload: 25
+recoil: 1
+shootCone: 20
+rotateSpeed: 10
+outlineColor: "242424"
+outlineRadius: 2
+shootSound: shootRipple 
+shoot: {
+  type: ShootSpread
+  shots: 1
+  spread: 3
+}
+ammoTypes: {
+  choking-gas-shell: {
+    type: BasicBulletType
+    speed: 5.5
+    damage: 10
+    lifetime: 22
+    width: 6
+    height: 8
+    splashDamage: 12
+    splashDamageRadius: 30
+    frontColor: "ffffff"
+    backColor: "b8c49a"
+    hitEffect: {
+      type: ParticleEffect
+      particles: 12
+      lifetime: 60
+      length: 28
+      sizeFrom: 5
+      sizeTo: 0.6
+      colorFrom: "b8c49a44"
+      colorTo: "8a9a6e00"
+    }
+    despawnEffect: {
+      type: ParticleEffect
+      particles: 4
+      lifetime: 40
+      length: 10
+      sizeFrom: 3
+      sizeTo: 0.5
+      colorFrom: "b8c49a44"
+      colorTo: "8a9a6e00"
+    }
+    status: slow
+    statusDuration: 180
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "erac-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "b8a52dff"
+      progress: heat
+      drawRegion: true
+    }
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "E08A2E00"
+      colorTo: "E08A2EFF"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  copper/40
+  lead/50
+  graphite/25
+]
+research: "duo"

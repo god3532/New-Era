@@ -1,0 +1,10 @@
+type: BufferedItemBridge
+size: 1
+health: 210
+range: 5
+transportTime: 1.8
+bufferCapacity: 10
+arrowPeriod: 0.9
+requirements: [ "brass/8", "zinc/5" ]
+category: distribution
+research: brass-junction

@@ -1,0 +1,111 @@
+type: "legs"
+health: 150000
+armor: 25
+speed: 0.5
+hitSize: 52
+isEnemy: true
+playerControllable: true
+rotateSpeed: 1.0
+accel: 0.02
+drag: 0.06
+outlineColor: "242424"
+outlineRadius: 3
+targetAir: true
+targetGround: true
+immunities: ["corroded", "burning", "melting", "sapped", "slow", "electrified", "blasted"]
+legCount: 6
+legMoveSpace: 0.8     
+legPairOffset: 6       
+legLength: 125      
+legExtension: -10        
+legBaseOffset: 9
+stepShake: 2       
+legLengthScl: 0.98    
+rippleScale: 7       
+allowLegStep: true
+weapons: [
+  {
+    name: "rust-lancer"
+    x: -22
+    y: 12
+	shootY: 13
+    mirror: true
+	rotate: true
+    reload: 45
+    shootSound: "shootLancer"
+    bullet: {
+      type: BasicBulletType
+      speed: 10
+      damage: 400
+      lifetime: 40
+      width: 8
+      height: 16
+      frontColor: "ffaa66"
+      backColor: "aa5522"
+      trailColor: "ffaa66"
+      trailWidth: 2
+      trailLength: 8
+      hitEffect: hitBulletBig
+      despawnEffect: hitBulletBig
+    }
+  }
+  {
+    name: "rusty-cannon"
+    x: -30
+    y: 25
+	shootY: 8
+    mirror: true
+	rotate: true
+    reload: 60
+    shootSound: "shootMissile"
+    bullet: {
+      type: MissileBulletType
+      speed: 4.5
+      damage: 150
+      lifetime: 60
+      width: 10
+      height: 14
+      splashDamage: 80
+      splashDamageRadius: 30
+      homingPower: 0.15
+      homingDelay: 10
+      frontColor: "ffaa44"
+      backColor: "884422"
+      trailColor: "ffaa44"
+      trailWidth: 3
+      trailLength: 12
+      hitEffect: blastExplosion
+      despawnEffect: blastExplosion
+    }
+  }
+  {
+    name: "ancient-cannon"
+    x: 0
+    y: -35
+	shootY: 21
+    mirror: false
+	rotate: true
+    reload: 100
+    shootSound: "shootArtillerySapBig"
+    shoot: {
+      type: ShootPattern
+      shots: 8
+      shotDelay: 9
+    }
+    bullet: {
+      type: BasicBulletType
+      speed: 7
+      damage: 80
+      lifetime: 50
+      width: 12
+      height: 18
+      frontColor: "ffffff"
+      backColor: "8bb82d"
+      trailColor: "8bb82d"
+      trailWidth: 3
+      trailLength: 10
+      hitEffect: blastExplosion
+      despawnEffect: blastExplosion
+    }
+  }
+]

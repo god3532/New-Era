@@ -1,0 +1,32 @@
+type: "mech"
+health: 260
+armor: 5
+speed: 0.85
+hitSize: 9
+rotateSpeed: 6
+accel: 0.08
+drag: 0.06
+outlineColor: "242424"
+outlineRadius: 2
+weapons: [
+  {
+    name: "chrome-dagger-weapon"
+    top: false
+    x: 4.5
+    y: 2
+    reload: 11
+    recoil: 1
+    shootSound: "shoot"
+    bullet: {
+      type: BasicBulletType
+      speed: 4.5
+      damage: 16
+      lifetime: 30
+      width: 7
+      height: 10
+      frontColor: "ffffff"
+      backColor: "e2b65d"
+    }
+  }
+]
+research: dagger

@@ -1,0 +1,29 @@
+type: Wall
+size: 3
+health: 8500
+requirements: [
+  {item: cast-iron, amount: 72}
+]
+destroyBullet: {
+  type: BasicBulletType
+  damage: 0
+  speed: 0.1
+  lifetime: 1.0
+  hitEffect: blastExplosion
+  despawnEffect: blastExplosion
+  splashDamage: 380
+  splashDamageRadius: 64.0
+  fragBullets: 24
+  fragBullet: {
+    type: BasicBulletType
+    speed: 6.5
+    damage: 60
+    lifetime: 20.0
+    width: 8
+    height: 18
+    frontColor: 7a7a7a
+    backColor: 3a3a3a
+  }
+}
+category: defense
+research: cast-iron-wall

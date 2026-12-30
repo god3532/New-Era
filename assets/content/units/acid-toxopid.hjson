@@ -1,0 +1,87 @@
+type: "legs"
+health: 15800
+armor: 40
+speed: 1.6
+hitSize: 18
+isEnemy: true
+playerControllable: true
+rotateSpeed: 2.7
+accel: 0.03
+drag: 0.02
+outlineColor: "242424"
+outlineRadius: 3
+immunities: [
+    "corroded"
+]
+legCount: 8
+legMoveSpace: 0.8
+legPairOffset: 3
+legLength: 75
+legExtension: -20
+legBaseOffset: 8
+stepShake: 1
+legLengthScl: 0.93
+rippleScale: 3
+legSpeed: 0.19
+weapons: [
+  {
+    name: "acid-spray"
+    x: 0
+    y: -15 
+    shootY: 20  	
+    top: true
+	rotate: true
+    mirror: false
+    reload: 10
+    shootSound: "shootToxopidShotgun"
+    bullet: {
+      type: BasicBulletType
+      speed: 5.7
+      damage: 140
+      lifetime: 40
+      width: 9
+      height: 13
+      hitEffect: corrosionVapor
+      despawnEffect: corrosionVapor
+      status: corroded
+      statusDuration: 250
+      splashDamage: 70
+      splashDamageRadius: 35
+      trailColor: "8bb82d"
+      trailWidth: 2.5
+      trailLength: 8
+      frontColor: "8bb82d"
+      backColor: "5a7a2a"
+    }
+  }
+  {
+    name: "gas-launcher"
+    x: -12
+    y: -2
+    top: true
+    mirror: true
+	rotate: true
+    reload: 18
+    shootSound: "shootArtillerySmall"
+    bullet: {
+      type: BasicBulletType
+      speed: 4.0
+      damage: 50
+      lifetime: 45
+      width: 12
+      height: 12
+      hitEffect: smokeCloud
+      despawnEffect: smokeCloud
+      status: slow
+      statusDuration: 400
+      splashDamage: 30
+      splashDamageRadius: 80
+      frontColor: "c2c29d"
+      backColor: "a0a080"
+      trailColor: "c2c29d"
+      trailWidth: 2
+      trailLength: 6
+      homingPower: 0.05
+    }
+  }
+]

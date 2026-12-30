@@ -1,0 +1,34 @@
+type: ItemTurret
+size: 2
+health: 300
+range: 280
+reload: 60
+shootCone: 5
+rotateSpeed: 4
+targetAir: true
+targetGround: true
+shootSound: shootLaser
+outlineColor: "242424"
+outlineRadius: 2
+ammoTypes: {
+  high_quartz: {
+    type: BasicBulletType
+    speed: 10
+    damage: 80
+    lifetime: 30
+    width: 6
+    height: 12
+    knockback: 1.5
+    frontColor: "e6f0ff"
+    backColor: "a0c4e8"
+    hitEffect: hitBulletSmall
+    despawnEffect: hitBulletSmall
+  }
+}
+requirements: [
+  high_quartz/40
+  silicon/25
+  titanium/15
+]
+category: turret
+research: foreshadow

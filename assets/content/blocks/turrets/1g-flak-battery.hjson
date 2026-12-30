@@ -1,0 +1,96 @@
+type: ItemTurret
+size: 3
+health: 2000
+category: turret
+targetAir: true
+targetGround: false
+reload: 40.0
+range: 320.0
+recoil: 4.0
+shake: 2.5
+shootCone: 12.0
+rotateSpeed: 5.0
+outlineColor: "242424"
+outlineRadius: 4
+shootSound: shootScatter
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+shootEffect: flakExplosion
+smokeEffect: {
+  type: ParticleEffect
+  particles: 6
+  lifetime: 45.0
+  length: 14.0
+  sizeFrom: 3.0
+  sizeTo: 0.6
+  colorFrom: "a68d8044"
+  colorTo: "54474100"
+}
+coolant: {
+  type: ConsumeLiquid
+  liquid: "graphite-lubricant"
+  amount: 0.05
+}
+coolantMultiplier: 20.0
+ammoTypes: {
+  monel: {
+    type: FlakBulletType
+    speed: 7.2
+    damage: 25
+    lifetime: 45.0
+    width: 10
+    height: 13
+    ammoMultiplier: 5
+    explodeRange: 35
+    splashDamage: 60
+    splashDamageRadius: 48
+    frontColor: "ffffff"
+    backColor: "dca175"
+    mixColorFrom: "bc855e"
+    status: corroded
+    statusDuration: 200.0
+    hitEffect: flakExplosion
+    despawnEffect: flakExplosion
+  }
+  copper: {
+    type: FlakBulletType
+    speed: 7.8
+    damage: 18
+    lifetime: 38.0
+    width: 9
+    height: 11
+    ammoMultiplier: 4
+    explodeRange: 25
+    splashDamage: 40
+    splashDamageRadius: 36
+    frontColor: "ffaa66"
+    backColor: "cc7733"
+    mixColorFrom: "aa5511"
+    hitEffect: flakExplosion
+    despawnEffect: flakExplosion
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "eraf-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "b8a52dff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  monel/100
+  copper/200
+  steel/150
+  silicon/120
+]
+research: 1f-flak-monel

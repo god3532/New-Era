@@ -1,0 +1,9 @@
+type: Battery
+size: 4
+health: 1200
+category: power
+requirements: [ "chromium/100", "copper-graphite-alloy/80", "silicon/120", "lead/150" ]
+consumes: {
+  powerBuffered: 60000
+}
+research: battery-large

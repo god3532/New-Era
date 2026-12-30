@@ -1,0 +1,12 @@
+type: Drill
+size: 2
+health: 300
+tier: 3
+drillTime: 300
+hasPower: true
+requirements: [ "steel/40", "silicon/20" ]
+consumes: {
+  power: 1.5
+}
+category: production
+research: bronzedrill2

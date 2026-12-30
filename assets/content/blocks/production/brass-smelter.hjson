@@ -1,0 +1,59 @@
+type: GenericCrafter
+size: 2
+health: 300
+craftTime: 55.0
+hasPower: true
+hasItems: true
+requirements: [ "copper/50", "lead/40", "zinc/20" ]
+consumes: {
+  power: 1.2
+  items: [
+    copper/3
+    zinc/1
+  ]
+}
+outputItem: brass/1
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 45.0
+  length: 13.0
+  sizeFrom: 5.5
+  sizeTo: 0.5
+  spin: 2.0
+  colorFrom: "f2d06b"
+  colorTo: "b8860b00"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 55.0
+  length: 8.0
+  sizeFrom: 2.0
+  sizeTo: 4.0
+  colorFrom: "d9c5b838"
+  colorTo: "eeeeee00"
+  cone: 5.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-top"
+      color: "eecb66"
+      glowIntensity: 1.1
+      glowScale: 5.0
+    }
+  ]
+}
+category: crafting
+research: zinc-smelter

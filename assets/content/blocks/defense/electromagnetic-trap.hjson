@@ -1,0 +1,22 @@
+type: ShockMine
+size: 1
+health: 40
+hasShadow: false
+destructible: true
+update: true
+rebuildable: true
+requirements: [ "copper-graphite-alloy/6", "silicon/8" ]
+bullet: {
+  type: LightningBulletType
+  damage: 40
+  lightningLength: 6
+  lightningLengthRand: 2
+  lightningCone: 360
+  status: electrified
+  statusDuration: 300
+  collidesAir: false
+  collidesGround: true
+  hitEffect: hitLancer
+}
+category: defense
+research: composite-inductor

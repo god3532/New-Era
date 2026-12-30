@@ -1,0 +1,56 @@
+type: com.god353.newera.world.blocks.LiquidSmokeDrill
+size: 2
+health: 400
+tier: 5
+drillTime: 240
+hasPower: true
+hasLiquids: true
+liquidCapacity: 25
+dryEffectChance: 0.020
+dryEffect: {
+  type: ParticleEffect
+  particles: 3
+  lifetime: 40
+  length: 10
+  sizeFrom: 2.4
+  sizeTo: 0.3
+  colorFrom: "ffffffbb"
+  colorTo: "cccccc00"
+}
+wetEffectChance: 0.025
+tintWithLiquid: false
+wetEffect: {
+  type: ParticleEffect
+  particles: 3
+  lifetime: 80
+  length: 10
+  sizeFrom: 2.8
+  sizeTo: 0.3
+  colorFrom: "88ff44dd"
+  colorTo: "2a7a1100"
+}
+liquidEffects: {
+  sulfuric-acid: {
+    type: ParticleEffect
+    particles: 3
+    lifetime: 80
+    length: 10
+    sizeFrom: 2.8
+    sizeTo: 0.3
+    colorFrom: "88ff44dd"
+    colorTo: "2a7a1100"
+  }
+}
+consumes: {
+  power: 3.2
+  liquid: {
+    liquid: sulfuric-acid
+    amount: 0.1
+    booster: true
+    optional: true
+  }
+}
+liquidBoostIntensity: 2.4
+requirements: [ "steel/80", "monel/80", "silicon/60" ]
+category: production
+research: blast-drill

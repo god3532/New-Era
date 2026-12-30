@@ -1,0 +1,36 @@
+type: GenericCrafter
+size: 2
+health: 220
+craftTime: 60
+hasPower: true
+hasLiquids: true
+liquidCapacity: 20
+consumes: {
+    power: 2.0
+    liquids: [
+        water/0.1
+    ]
+}
+outputItem: snow/1
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: "-bottom"
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: water
+      suffix: "-liquid"
+    }
+    DrawDefault
+  ]
+}
+requirements: [
+    copper/40
+    lead/30
+    silicon/20
+]
+category: crafting
+research: graphite-press

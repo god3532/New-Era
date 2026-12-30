@@ -1,0 +1,7 @@
+type: liquid
+color: dca47d
+flammability: 0.0
+explosiveness: 0.0
+viscosity: 0.9
+heatCapacity: 0.8
+research: graphite-lubricant

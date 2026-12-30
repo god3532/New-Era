@@ -1,0 +1,122 @@
+type: ItemTurret
+size: 3
+health: 1600
+range: 230.0
+shootCone: 20.0
+rotateSpeed: 6.0
+shootSound: shootFlamePlasma
+reload: 4.5
+shootY:10
+outlineColor: "242424"
+outlineRadius: 4
+targetAir: false
+targetGround: true
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.06
+}
+coolantMultiplier: 20.0
+shoot: {
+  type: ShootBarrel
+  shots: 2
+  shotDelay: 2
+  barrels: [
+    -6.0,  0.0, 0,      
+     6.0,  0.0, 0       
+  ]
+}
+ammoTypes: {
+  coal: {
+    type: BasicBulletType
+    speed: 6.0
+    damage: 22
+    lifetime: 40.0
+    ammoMultiplier: 5
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.6
+    frontColor: ff9100
+	backColor: ff9100
+    lightColor: ff5500
+    status: burning
+    statusDuration: 160.0
+    pierce: true
+  }
+  coke: {
+    type: BasicBulletType
+    speed: 5.2
+    damage: 45
+    lifetime: 30.0
+    ammoMultiplier: 3
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.6
+    frontColor: ff5500
+	backColor: ff5500
+    lightColor: ff1100
+    status: burning
+    statusDuration: 300.0
+    pierce: true
+    hitSize: 14.0
+    rangeChange: -74
+  }
+  anthracite: {
+    type: BasicBulletType
+    speed: 4.5
+    damage: 80
+    lifetime: 32.0
+    ammoMultiplier: 2
+    shootEffect: fireHit
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    trailEffect: fireHit
+    trailChance: 0.8
+    frontColor: ffffff
+	backColor: ffffff
+    lightColor: ffaa00
+    status: burning
+    statusDuration: 480.0
+    pierce: true
+    hitSize: 22.0
+    splashDamage: 50
+    splashDamageRadius: 30.0
+    rangeChange: -86
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "era-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "33330000"
+      colorTo: "ff8800ff"
+      progress: heat
+      drawRegion: true
+    }
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "BC702900"
+      colorTo: "BC7029FF"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  steel/215
+  copper/300
+  lead/230
+  silicon/120
+]
+category: turret
+research: 1k-thermal-flamethrower

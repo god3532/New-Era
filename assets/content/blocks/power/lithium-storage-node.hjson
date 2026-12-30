@@ -1,0 +1,14 @@
+type: PowerNode
+size: 2
+health: 200
+laserRange: 8
+maxNodes: 8
+hasPower: true
+consumesPower: true
+outputsPower: true
+consumes: {
+  powerBuffered: 2000
+}
+category: power
+requirements: [ "lithium/8", "lead/12", "silicon/6" ]
+research: battery

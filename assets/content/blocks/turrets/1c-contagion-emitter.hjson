@@ -1,0 +1,114 @@
+type: ItemTurret
+size: 3
+health: 2400
+category: turret
+targetAir: true
+targetGround: true
+range: 260.0
+reload: 45.0
+recoil: 3.0
+shootCone: 15.0
+rotateSpeed: 4.0
+outlineColor: "242424"
+outlineRadius: 4
+shootSound: shootRipple
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+ammoTypes: {
+  acid-shell: {
+    type: BasicBulletType
+    speed: 7.0
+    damage: 60
+    lifetime: 37.0
+    width: 12
+    height: 16
+    trailColor: "8bb82d"
+    trailWidth: 3
+    trailLength: 9
+    splashDamage: 40
+    splashDamageRadius: 36
+    status: corroded
+    statusDuration: 300.0
+  }
+  choking-gas-shell: {
+    type: BasicBulletType
+    speed: 6.5
+    damage: 35
+    lifetime: 40.0
+    width: 11
+    height: 14
+    splashDamage: 45
+    splashDamageRadius: 96
+    frontColor: "ffffff"
+    backColor: "7ea873"
+    hitEffect: {
+      type: ParticleEffect
+      particles: 30
+      lifetime: 140.0
+      length: 64.0
+      sizeFrom: 11.0
+      sizeTo: 1.5
+      colorFrom: "7ea87322"
+      colorTo: "4b684500"
+    }
+    despawnEffect: {
+      type: ParticleEffect
+      particles: 8
+      lifetime: 60.0
+      length: 16.0
+      sizeFrom: 5.0
+      sizeTo: 1.0
+      colorFrom: "7ea87322"
+      colorTo: "4b684500"
+    }
+    status: slow
+    statusDuration: 240.0
+  }
+  viscous-shell: {
+    type: BasicBulletType
+    speed: 6.8
+    damage: 50
+    lifetime: 38.0
+    width: 12
+    height: 15
+    trailColor: "393e46"
+    trailWidth: 3
+    trailLength: 8
+    splashDamage: 30
+    splashDamageRadius: 48
+    status: slow
+    statusDuration: 400.0
+  }
+}
+requirements: [
+  steel/220
+  monel/140
+  silicon/160
+]
+drawer: {
+  type: DrawTurret
+  basePrefix: "erac-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff330000"
+      colorTo: "ffaa22ff"
+      progress: heat
+      drawRegion: true
+    }
+	{
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "E08A2E00"
+      colorTo: "E08A2EFF"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+research: 1b-caustic-sprayer

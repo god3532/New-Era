@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: quartzore
+variants: 3
+mapColor: b8b8b8

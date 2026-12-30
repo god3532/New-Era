@@ -1,0 +1,41 @@
+type: ConsumeGenerator
+size: 3
+health: 950
+hasPower: true
+hasItems: true
+hasLiquids: true
+requirements: [ "copper-graphite-alloy/110", "silicon/166", "lead/135" ]
+powerProduction: 6.8      
+consumes: {
+  items: [
+    {item: "coke", amount: 2}
+  ]
+  liquids: [
+    {liquid: water, amount: 0.2}  
+  ]
+}
+itemDuration: 140.0
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-glow"
+      color: 4cc9f0
+    }
+    {
+      type: DrawParticles
+      color: ffffff
+      alpha: 0.4
+      particles: 8
+      particleLife: 60.0
+      particleSize: 5.0
+      particleRad: 20.0
+    }
+  ]
+}
+category: power
+research: rtg-generator

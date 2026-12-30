@@ -1,0 +1,4 @@
+type: OreBlock
+itemDrop: ti-magnetite
+variants: 3
+mapColor: 6B4A3A

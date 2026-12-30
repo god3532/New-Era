@@ -1,0 +1,10 @@
+type: BufferedItemBridge
+size: 1
+health: 320
+range: 12
+requirements: [ "brass/12", "zinc/8", "copper-graphite-alloy/6" ]
+consumes: {
+  power: 0.90
+}
+category: distribution
+research: brass-item-bridge

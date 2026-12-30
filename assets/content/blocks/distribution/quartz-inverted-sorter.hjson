@@ -1,0 +1,7 @@
+type: Sorter
+size: 1
+health: 45
+invert: true
+requirements: [ "high_quartz/2", "silicon/1" ]
+category: distribution
+research: quartz-sorter

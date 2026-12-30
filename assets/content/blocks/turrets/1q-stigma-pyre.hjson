@@ -1,0 +1,86 @@
+type: ItemTurret
+size: 3
+health: 2400
+category: turret
+targetAir: false
+targetGround: true
+range: 220.0
+reload: 14.0
+recoil: 3.0
+shootCone: 10.0
+rotateSpeed: 4.5
+outlineColor: "242424"
+outlineRadius: 3
+shootSound: shootFlamePlasma
+shoot: {
+  type: ShootPattern
+  shots: 1
+}
+ammoTypes: {
+  napalm-shell: {
+    type: BasicBulletType
+    speed: 6.5
+    damage: 70
+    lifetime: 32.0
+    width: 12
+    height: 16
+    hitEffect: hitFlamePlasma
+    despawnEffect: hitFlamePlasma
+    incendChance: 1.0
+    incendAmount: 4
+    status: burning
+    statusDuration: 420.0
+  }
+    thermite-grease: {
+    type: BasicBulletType
+    speed: 5.8
+    damage: 110
+    lifetime: 34.0
+    width: 13
+    height: 17
+    frontColor: "ffffff"
+    backColor: "ffaa00"
+    trailColor: "ff7700"
+    trailWidth: 3
+    trailLength: 10
+    splashDamage: 85
+    splashDamageRadius: 40.0
+    hitEffect: blastExplosion
+    despawnEffect: hitFlamePlasma
+    incendChance: 1.0
+    incendAmount: 5
+    status: melting
+    statusDuration: 420.0
+    rangeChange: -25.0
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "eran-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ff6600ff"
+      progress: heat
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-glow"
+      blending: additive
+      color: "DD915600"
+      colorTo: "DD9156FF"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}
+requirements: [
+  steel/150
+  cast-iron/120
+  silicon/90
+]
+research: 1p-stigma-incendiary

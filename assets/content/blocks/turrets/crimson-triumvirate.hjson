@@ -1,0 +1,374 @@
+type: hjsonpp.expand.blocks.defense.ModeTurret
+size: 11
+health: 32000
+armor: 25.0
+range: 460.0
+shootCone: 10.0
+rotateSpeed: 1.4
+reload: 110.0
+recoil: 3.0
+recoilTime: 45.0
+shake: 10.0
+shootX: 0.0
+shootY: 0.0
+shootWarmupSpeed: 0.04
+loopSound: beamMeltdown
+loopSoundVolume: 2.0
+chargeSound: chargeCorvus
+heatColor: "ff3311"
+cooldownTime: 45.0
+outlineColor: "242424"
+outlineRadius: 4
+targetAir: true
+targetGround: true
+hasPower: true
+hasLiquids: true
+liquidCapacity: 100.0
+consumes: {
+  power: 45.0
+}
+coolant: {
+  type: ConsumeLiquid
+  liquid: "copper-lubricant"
+  amount: 0.4
+  optional: true
+  booster: true
+}
+coolantMultiplier: 2.0
+recoils: 3
+shoot: {
+  type: ShootBarrel
+  shots: 3
+  shotDelay: 12.0
+  barrels: [
+    -31.5, 25.0,  4.5,
+     31.5, 25.0, -4.5,
+      0.0, 12.0,  0.0
+  ]
+}
+turretModes: [
+  {
+    name: "cascade"
+    path: "new_era"
+    reloadMultiplier: 1.0
+    accuracyMultiplier: 1.2
+    rangeChange: 0.0
+    barColor: "ff5533ff"
+    modeSound:  shootSmite
+    modePattern: {
+      type: ShootBarrel
+      shots: 3
+      shotDelay: 12.0
+     barrels: [
+    -31.5, 25.0,  4.5,
+     31.5, 25.0, -4.5,
+      0.0, 12.0,  0.0
+      ]
+    }
+           centerAmmoTypes: {
+      laser-crystal: {
+        type: ContinuousLaserBulletType
+        shootSound: shootMeltdown
+        damage: 140
+        length: 465.0
+        width: 11.0
+        lifetime: 85.0
+        drawSize: 520.0
+        colors: [ "8a0a0a66", "d92323aa", "ff6644", "ffffff" ]
+        pierceArmor: true
+        status: melting
+        statusDuration: 360.0
+        incendChance: 0.4
+        incendAmount: 2
+        hitEffect: hitMeltdown
+      }
+      depleted-uranium-shell: {
+        type: ContinuousLaserBulletType
+        shootSound: shootMeltdown
+        damage: 180
+        length: 475.0
+        width: 13.0
+        lifetime: 90.0
+        drawSize: 540.0
+        colors: [ "7a050566", "cc1818aa", "ff5533", "ffffff" ]
+        pierceArmor: true
+        status: melting
+        statusDuration: 420.0
+        incendChance: 0.5
+        incendAmount: 3
+        hitEffect: hitMeltdown
+      }
+    }
+  }
+  {
+    name: "beams"
+    path: "new_era"
+    reloadMultiplier: 0.45
+    accuracyMultiplier: 2.5
+    rangeChange: 120.0
+    ammoUseChange: 1
+    barColor: "ff1a1aff"
+    modeSound: shootMeltdown
+    modePattern: {
+      type: ShootBarrel
+      shots: 1
+      firstShotDelay: 75.0
+      barrels: [
+        0.0, 15.0, 0
+      ]
+    }
+       modeAmmoTypes: {
+           laser-crystal: {
+        type: ContinuousLaserBulletType
+        damage: 320
+        length: 600.0
+        width: 18.0
+        lifetime: 220.0
+        drawSize: 680.0
+        timescaleDamage: true
+        colors: [ "ec745855", "ec7458aa", "ff9c5a", "ffffff" ]
+        hitColor: "ff9c5a"
+        hitEffect: hitMeltdown
+        status: melting
+        statusDuration: 600.0
+        incendChance: 0.4
+        incendSpread: 5.0
+        incendAmount: 2
+        chargeEffect: {
+          type: MultiEffect
+          effects: [
+            {
+              type: WaveEffect
+              lifetime: 75
+              sizeFrom: 65
+              sizeTo: 0
+              strokeFrom: 0
+              strokeTo: 6.0
+              colorFrom: "ff111100"
+              colorTo: "ff2222"
+            }
+            {
+              type: ParticleEffect
+              particles: 24
+              lifetime: 75
+              length: -60
+              baseLength: 60
+              sizeFrom: 0.5
+              sizeTo: 5.0
+              colorFrom: "ff111100"
+              colorTo: "ffffff"
+            }
+          ]
+        }
+      }
+      depleted-uranium-shell: {
+        type: ContinuousLaserBulletType
+        damage: 410
+        length: 620.0
+        width: 21.0
+        lifetime: 200.0
+        drawSize: 680.0
+        shake: 3.0
+        colors: [ "7a050566", "cc1818aa", "ff5533", "ffffff" ]
+        pierceArmor: true
+        status: melting
+        statusDuration: 720.0
+        incendChance: 0.8
+        incendAmount: 4
+        hitEffect: hitMeltdown
+      }
+    }
+  }
+  {
+    name: "flank"
+    path: "new_era"
+    reloadMultiplier: 1.35
+    accuracyMultiplier: 1.5
+    rangeChange: 80.0
+    ammoUseChange: 1
+    barColor: "ff9922ff"
+    modeSound: shootSmite
+    modePattern: {
+      type: ShootBarrel
+      shots: 2
+      shotDelay: 8.0
+      barrels: [
+    -31.5, 25.0,  4.5,
+     31.5, 25.0, -4.5,
+      ]
+    }
+    modeAmmoTypes: {
+      laser-crystal: {
+        type: BasicBulletType
+        speed: 11.0
+        damage: 950
+        splashDamage: 480
+        splashDamageRadius: 68.0
+        lifetime: 50.0
+        width: 20
+        height: 36
+		homingPower: 0.04
+        homingRange: 120.0
+        frontColor: "ffffff"
+        backColor: "ff3322"
+        trailColor: "ff4422"
+        trailWidth: 5.0
+        trailLength: 20
+        pierce: true
+        pierceCap: 3
+        pierceArmor: true
+        status: melting
+        statusDuration: 420.0
+        shootEffect: {
+          type: MultiEffect
+          effects: [
+            shootTitan
+            {
+              type: WaveEffect
+              lifetime: 18
+              sizeFrom: 4
+              sizeTo: 34
+              strokeFrom: 4.0
+              strokeTo: 0
+              colorFrom: "ff5533"
+              colorTo: "ff000000"
+            }
+          ]
+        }
+        hitEffect: {
+          type: MultiEffect
+          effects: [
+            titanExplosion
+            {
+              type: WaveEffect
+              lifetime: 24
+              sizeFrom: 6
+              sizeTo: 68
+              strokeFrom: 5.0
+              strokeTo: 0
+              colorFrom: "ff4422"
+              colorTo: "88000000"
+            }
+          ]
+        }
+      }
+      depleted-uranium-shell: {
+        type: BasicBulletType
+        speed: 12.0
+        damage: 1250
+        splashDamage: 620
+        splashDamageRadius: 76.0
+        lifetime: 46.0
+        width: 22
+        height: 40
+		homingPower: 0.04
+        homingRange: 120.0
+        frontColor: "ffffff"
+        backColor: "ff5522"
+        trailColor: "ff6622"
+        trailWidth: 5.5
+        trailLength: 22
+        pierce: true
+        pierceCap: 4
+        pierceArmor: true
+        status: corroded
+        statusDuration: 480.0
+        hitEffect: titanExplosionLarge
+      }
+    }
+  }
+]
+ammoTypes: {
+  laser-crystal: {
+    type: BasicBulletType
+    speed: 10.0
+    damage: 580
+    splashDamage: 280
+    splashDamageRadius: 48.0
+    lifetime: 46.0
+    width: 16
+    height: 30
+	homingPower: 0.04
+    homingRange: 120.0
+    frontColor: "ffffff"
+    backColor: "ff3322"
+    trailColor: "ff4422"
+    trailWidth: 4.0
+    trailLength: 16
+    pierce: true
+    pierceCap: 2
+    pierceArmor: true
+    status: melting
+    statusDuration: 300.0
+    hitEffect: blastExplosion
+  }
+  depleted-uranium-shell: {
+    type: BasicBulletType
+    speed: 10.5
+    damage: 780
+    splashDamage: 340
+    splashDamageRadius: 54.0
+    lifetime: 44.0
+    width: 18
+    height: 34
+	homingPower: 0.04
+    homingRange: 120.0
+    frontColor: "ffffff"
+    backColor: "ff5522"
+    trailColor: "ff6622"
+    trailWidth: 4.5
+    trailLength: 18
+    pierce: true
+    pierceCap: 3
+    pierceArmor: true
+    status: corroded
+    statusDuration: 360.0
+    hitEffect: titanExplosionSmall
+  }
+}
+drawer: {
+  type: DrawTurret
+  basePrefix: "erat-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-center-heat"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ff4422ff"
+      recoilIndex: 0
+      progress: recoil
+      moveY: 0
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-barrel-left"
+      progress: recoil
+      recoilIndex: 1
+      moveY: -9.0
+      under: false
+      drawRegion: true
+    }
+    {
+      type: RegionPart
+      suffix: "-barrel-right"
+      progress: recoil
+      recoilIndex: 2
+      moveY: -9.0
+      under: false
+      drawRegion: true
+    }
+  ]
+}
+category: turret
+research: crimson-sovereign
+requirements: [
+  "cobalt-chrome/900"
+  "aluminoceramics/750"
+  "tantalum/480"
+  "niobium/400"
+  "laser-crystal/280"
+  "upgrade-chip/90"
+  "silicon/1000"
+]

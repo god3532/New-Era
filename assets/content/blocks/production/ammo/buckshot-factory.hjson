@@ -1,0 +1,79 @@
+type: hjsonpp.expand.blocks.crafting.MultiRecipeCrafter
+size: 3
+health: 920
+hasPower: true
+hasItems: true
+category: crafting
+research: brass-smelter
+requirements: [
+  "copper/75"
+  "lead/60"
+  "brass/25"
+  "silicon/30"
+]
+
+craftEffect: {
+  type: ParticleEffect
+  particles: 6
+  region: "shell"
+  lifetime: 50.0
+  length: 20.0
+  sizeFrom: 7.0
+  sizeTo: 0.6
+  spin: 2.0
+  colorFrom: "f2d06b"
+  colorTo: "b8860b00"
+  interp: pow2Out
+}
+updateEffect: {
+  type: ParticleEffect
+  particles: 1
+  lifetime: 65.0
+  length: 12.0
+  sizeFrom: 2.5
+  sizeTo: 5.0
+  colorFrom: "d9c5b838"
+  colorTo: "ffffff00"
+  cone: 6.0
+}
+updateEffectChance: 0.02
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    { type: DrawDefault }
+    {
+      type: DrawGlowRegion
+      suffix: "-tor"
+      color: "ff6a00"
+      glowIntensity: 1.15
+      glowScale: 5.0
+    }
+  ]
+}
+
+recipes: [
+  {
+    input: [
+      "brass/1"
+      "pyratite/1"
+    ]
+    output: [
+      "standard-buckshot/1"
+    ]
+    recipeTime: 45.0
+    powerUse: 1.2
+  }
+  {
+    input: [
+      "brass/1"
+      "pyratite/1"
+      "zinc/1"
+    ]
+    output: [
+      "heavy-buckshot/1"
+    ]
+    recipeTime: 50.0
+    powerUse: 1.5
+  }
+]

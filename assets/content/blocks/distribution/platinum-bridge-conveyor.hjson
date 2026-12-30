@@ -1,0 +1,11 @@
+type: BufferedItemBridge
+size: 1
+health: 400
+range: 5
+transportTime: 1.2
+arrowPeriod: 0.7
+arrowTimeScl: 2.5
+bufferCapacity: 16
+requirements: [ "platinum/8", "steel/7", "graphite/5" ]
+category: distribution
+research: platinum-junction

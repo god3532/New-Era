@@ -1,0 +1,85 @@
+type: ItemTurret
+size: 4
+health: 3800
+range: 280
+reload: 20
+shake: 2
+shootSound: shootScepter
+shootY: 4
+shoot: {
+  type: ShootBarrel
+  shots: 2
+  shotDelay: 10
+  barrels: [
+    -10.3,  0.0, 0,
+     10.3,  0.0, 0
+  ]
+}
+recoils: 2
+recoil: 4
+cooldownTime: 18
+outlineColor: "242424"
+outlineRadius: 2
+hasPower: true
+consumes: {
+  power: 3.0
+}
+ammoTypes: {
+  titanium-chromium-bullet: {
+    type: BasicBulletType
+    speed: 9
+    damage: 85
+    width: 11
+    height: 16
+    lifetime: 32
+    pierce: true
+    pierceCap: 2
+  }
+  cobalt-zinc-bullet: {
+    type: BasicBulletType
+    speed: 8
+    damage: 110
+    width: 11
+    height: 16
+    lifetime: 35
+    buildingDamageMultiplier: 1.2
+  }
+}
+requirements: [
+  steel/350
+  brass/200
+  chromium/120
+  silicon/180
+]
+category: turret
+research: twin3
+drawer: {
+  type: DrawTurret
+  basePrefix: "eran-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-barrel-left"
+      progress: recoil
+      recoilIndex: 0
+      moveY: -3
+      mirror: false
+      under: false
+      layerOffset: 0.001
+      heatProgress: heat
+      heatColor: "ff6633"
+    }
+    {
+      type: RegionPart
+      suffix: "-barrel-right"
+      progress: recoil
+      recoilIndex: 1
+      moveY: -3
+      mirror: false
+      under: false
+      layerOffset: 0.001
+      heatProgress: heat
+      heatColor: "ff6633"
+    }
+  ]
+}

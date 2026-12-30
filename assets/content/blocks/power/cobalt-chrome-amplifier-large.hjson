@@ -1,0 +1,8 @@
+type: PowerNode
+size: 2
+health: 400
+laserRange: 18
+maxNodes: 20
+requirements: [ "cobalt-chrome/18", "titanium/12", "silicon/8" ]
+category: power
+research: cobalt-chrome-amplifier

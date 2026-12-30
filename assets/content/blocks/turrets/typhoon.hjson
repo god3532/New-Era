@@ -1,0 +1,70 @@
+type: hjsonpp.expand.blocks.defense.AccelItemTurret
+size: 8
+health: 12500
+range: 480
+reload: 1
+shootWarmupSpeed: 0.015
+linearWarmup: true
+shootSound: shootCyclone
+inaccuracy: 15
+
+speedUpPerShoot: 0.2
+maxAccel: 5.0
+cooldownSpeed: 0.1
+cooldownInterval: 60
+
+shoot: {
+  type: ShootAlternate
+  shots: 4
+  barrels: 4
+  spread: 1
+  shotDelay: 0
+}
+recoil: 5
+shake: 3
+outlineColor: "242424"
+outlineRadius: 2
+hasPower: true
+consumes: {
+  power: 28.0
+}
+ammoTypes: {
+  standard-buckshot: {
+    type: BasicBulletType
+    speed: 10
+    damage: 30
+    width: 4
+    height: 7
+    lifetime: 48
+    shootEffect: shootSmallSmoke
+  }
+  heavy-buckshot: {
+    type: BasicBulletType
+    speed: 11
+    damage: 50
+    width: 4
+    height: 7
+    lifetime: 44
+    pierce: true
+    pierceCap: 5
+    shootEffect: shootSmallSmoke
+  }
+}
+requirements: [ "steel/1200", "nichrome/550", "brass/600", "silicon/800" ]
+category: turret
+research: twin-cannon
+drawer: {
+  type: DrawTurret
+  basePrefix: "erat-"
+  parts: [
+    {
+      type: RegionPart
+      suffix: "-heat"
+      blending: additive
+      color: "ff220000"
+      colorTo: "ff6600ff"
+      progress: heat
+      drawRegion: true
+    }
+  ]
+}

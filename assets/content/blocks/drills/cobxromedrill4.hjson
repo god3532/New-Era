@@ -1,0 +1,12 @@
+type: Drill
+size: 4
+health: 1500
+tier: 6
+drillTime: 120
+hasPower: true
+requirements: [ "cobalt-chrome/190", "titanium/80", "silicon/70" ]
+consumes: {
+  power: 6.0
+}
+category: production
+research: induction-drill

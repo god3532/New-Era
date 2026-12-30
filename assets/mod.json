@@ -1,0 +1,12 @@
+{
+  "name": "new_era",
+  "displayName": "[#FFD700]New [#66CCFF]Era",
+  "author": "[#FF6B6B]god353",
+  "description": "Новая эра индустрии и войны.\n[#AAAAAA]Добавляет уникальные сплавы, вооружение и логистику.\n[#FFAA44]➤ [white]Новые патроны, жидкости и производственные цепочки.\n[#FFAA44]➤ [white]Сверхпрочные стены и мощные турели.\n[#FFAA44]➤ [white]Улучшенные юниты и энергосистемы.\n[gray]Версия [white]1.2[gray] | Автор: [white]god353",
+  "version": "1.2.0",
+  "minGameVersion": "154",
+  "hidden": false,
+  "repo": "god353/new-era",
+  "main": "com.god353.newera.NewEraMod",
+  "java": true
+ }
