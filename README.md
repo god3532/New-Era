@@ -14,6 +14,7 @@
 * **Tactical Turrets & Ammo System:** Construct over 40 new turrets—from flak cannons and acid sprayers to railguns and black-hole/laser weapons. Switch firing modes on advanced turrets and produce specialized ammunition (EMP, depleted uranium, napalm, buckshot, and more).
 * **Expanded Logistics & Power:** Transport resources using tiered brass, vanadium, quartz, platinum, and induction conveyors/conduits, powered by new solar panels, batteries, and uranium reactors.
 * **New Units & Sectors:** Deploy custom ground and air units, battle unique bosses, and conquer new planetary sectors.
+* the campaign isn't working!!
 
 ### Installation
 1. Open **Mindustry v8** (build 154 or newer).
@@ -33,6 +34,7 @@
 * **Тактические турели и система боеприпасов:** Стройте более 40 новых турелей — от зениток и кислотных распылителей до рельсотронов и лазерного/гравитационного оружия. Переключайте режимы стрельбы на продвинутых турелях и производите специальные снаряды (ЭМИ, обеднённый уран, напалм, картечь и др.).
 * **Расширенная логистика и энергетика:** Транспортируйте ресурсы по многоуровневым латунным, ванадиевым, кварцевым, платиновым и индукционным конвейерам и трубам, питая базу от новых солнечных панелей, батарей и урановых реакторов.
 * **Новые юниты и сектора:** Создавайте уникальных наземных и воздушных юнитов, сражайтесь с боссами и захватывайте новые планетарные сектора.
+* кампания не работает!!
 
 ### Установка
 1. Запустите **Mindustry v8** (билд 154 или новее).
