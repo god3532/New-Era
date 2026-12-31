@@ -16,7 +16,7 @@
 * **New Units & Sectors:** Deploy custom ground and air units, battle unique bosses, and conquer new planetary sectors.
 
 ### Installation
-1. Open **Mindustry v8** (build 158 or newer).
+1. Open **Mindustry v8** (build 154 or newer).
 2. Go to **Mods** -> **Mod Browser**.
 3. Search for `New Era` and click **Install**.
 *(Alternatively, download the latest `.jar` file from the [Releases](../../releases) page and place it into your Mindustry `mods` folder).*
@@ -35,7 +35,7 @@
 * **Новые юниты и сектора:** Создавайте уникальных наземных и воздушных юнитов, сражайтесь с боссами и захватывайте новые планетарные сектора.
 
 ### Установка
-1. Запустите **Mindustry v8** (билд 158 или новее).
+1. Запустите **Mindustry v8** (билд 154 или новее).
 2. Перейдите в **Моды** -> **Браузер модов**.
 3. Найдите в поиске `New Era` и нажмите **Установить**.
 *(Также можно скачать готовый `.jar`-файл со страницы [Releases](../../releases) и вручную закинуть его в папку `mods` вашей игры).*
