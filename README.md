@@ -15,6 +15,7 @@
 * **Expanded Logistics & Power:** Transport resources using tiered brass, vanadium, quartz, platinum, and induction conveyors/conduits, powered by new solar panels, batteries, and uranium reactors.
 * **New Units & Sectors:** Deploy custom ground and air units, battle unique bosses, and conquer new planetary sectors.
 * the campaign isn't working!!
+* mod is 40% complete
 
 ### Installation
 1. Open **Mindustry v8** (build 154 or newer).
@@ -35,6 +36,7 @@
 * **Расширенная логистика и энергетика:** Транспортируйте ресурсы по многоуровневым латунным, ванадиевым, кварцевым, платиновым и индукционным конвейерам и трубам, питая базу от новых солнечных панелей, батарей и урановых реакторов.
 * **Новые юниты и сектора:** Создавайте уникальных наземных и воздушных юнитов, сражайтесь с боссами и захватывайте новые планетарные сектора.
 * кампания не работает!!
+* мод завершён на 40 %
 
 ### Установка
 1. Запустите **Mindustry v8** (билд 154 или новее).
