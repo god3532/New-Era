@@ -6,7 +6,7 @@
 
 ## English
 
-**New Era** is a large-scale content and mechanics expansion for **Mindustry v8 (build 158+)** that deepens industrial production chains, base defense, and planetary exploration.
+**New Era** is a large-scale content and mechanics expansion for **Mindustry v8 (build 154+)** that deepens industrial production chains, base defense, and planetary exploration.
 
 ### Key Features
 * **Deep Metallurgy & Chemistry:** Mine over a dozen new ores (bauxite, uranium, platinum, quartz, chromium, etc.) and refine them through multi-stage smelting, electrolysis, and chemical synthesis into advanced alloys like nichrome, monel, invar, and aluminoceramics.
@@ -25,7 +25,7 @@
 
 ## Русский
 
-**New Era** — это масштабное контент- и механик-расширение для **Mindustry v8 (билд 158+)**, которое углубляет производственные цепочки, оборону базы и исследование планет.
+**New Era** — это масштабное контент- и механик-расширение для **Mindustry v8 (билд 154+)**, которое углубляет производственные цепочки, оборону базы и исследование планет.
 
 ### Основные особенности
 * **Глубокая металлургия и химия:** Добывайте более десятка новых руд (бокситы, уран, платину, кварц, хром и др.) и перерабатывайте их через многоступенчатую плавку, электролиз и химический синтез в продвинутые сплавы — нихром, монель, инвар и алюмокерамику.
